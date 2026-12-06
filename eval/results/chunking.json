@@ -1,0 +1,962 @@
+{
+  "chapter": {
+    "chapter_hit@5": 1.0,
+    "subsection_hit@5": null,
+    "avg_chunk_words": 433,
+    "retrieval_rows": [
+      {
+        "id": 15,
+        "chapter_hit@5": true,
+        "subsection_hit@5": null,
+        "top": [
+          "all-employee-handbook#5-remote-and-hybrid-working",
+          "all-employee-handbook#26-frequently-asked-questions",
+          "all-employee-handbook#21-relocation-and-business-travel",
+          "all-employee-handbook#18-leaving-the-company",
+          "all-employee-handbook#9-equipment-and-workspace"
+        ],
+        "avg_chunk_words": 470
+      },
+      {
+        "id": 16,
+        "chapter_hit@5": true,
+        "subsection_hit@5": null,
+        "top": [
+          "all-employee-handbook#26-frequently-asked-questions",
+          "all-employee-handbook#5-remote-and-hybrid-working",
+          "all-employee-handbook#8-benefits-and-wellbeing",
+          "all-employee-handbook#3-employment-basics",
+          "all-employee-handbook#22-office-guides"
+        ],
+        "avg_chunk_words": 544
+      },
+      {
+        "id": 17,
+        "chapter_hit@5": true,
+        "subsection_hit@5": null,
+        "top": [
+          "all-employee-handbook#6-performance-management",
+          "all-employee-handbook#18-leaving-the-company",
+          "all-employee-handbook#20-recruitment-referrals-and-internal-mobility",
+          "all-employee-handbook#24-a-guide-for-people-managers",
+          "all-employee-handbook#9-equipment-and-workspace"
+        ],
+        "avg_chunk_words": 501
+      },
+      {
+        "id": 18,
+        "chapter_hit@5": true,
+        "subsection_hit@5": null,
+        "top": [
+          "all-employee-handbook#7-learning-and-development",
+          "all-employee-handbook#21-relocation-and-business-travel",
+          "all-employee-handbook#26-frequently-asked-questions",
+          "all-employee-handbook#8-benefits-and-wellbeing",
+          "all-employee-handbook#18-leaving-the-company"
+        ],
+        "avg_chunk_words": 467
+      },
+      {
+        "id": 19,
+        "chapter_hit@5": true,
+        "subsection_hit@5": null,
+        "top": [
+          "all-employee-handbook#26-frequently-asked-questions",
+          "all-employee-handbook#18-leaving-the-company",
+          "all-employee-handbook#25-glossary",
+          "all-employee-handbook#17-raising-concerns-and-resolving-disagreements",
+          "all-employee-handbook#8-benefits-and-wellbeing"
+        ],
+        "avg_chunk_words": 448
+      },
+      {
+        "id": 20,
+        "chapter_hit@5": true,
+        "subsection_hit@5": null,
+        "top": [
+          "all-employee-handbook#8-benefits-and-wellbeing",
+          "all-employee-handbook#26-frequently-asked-questions",
+          "all-employee-handbook#27-appendices",
+          "all-employee-handbook#25-glossary",
+          "all-employee-handbook#23-culture-events-and-community"
+        ],
+        "avg_chunk_words": 453
+      },
+      {
+        "id": 21,
+        "chapter_hit@5": true,
+        "subsection_hit@5": null,
+        "top": [
+          "all-employee-handbook#9-equipment-and-workspace",
+          "all-it-security-handbook#devices",
+          "all-employee-handbook#18-leaving-the-company",
+          "all-employee-handbook#5-remote-and-hybrid-working",
+          "all-employee-handbook#26-frequently-asked-questions"
+        ],
+        "avg_chunk_words": 377
+      },
+      {
+        "id": 22,
+        "chapter_hit@5": true,
+        "subsection_hit@5": null,
+        "top": [
+          "all-employee-handbook#22-office-guides",
+          "all-employee-handbook#10-health-safety-and-wellbeing-at-work",
+          "all-employee-handbook#1-welcome-and-company-overview",
+          "all-employee-handbook#8-benefits-and-wellbeing",
+          "all-employee-handbook#26-frequently-asked-questions"
+        ],
+        "avg_chunk_words": 508
+      },
+      {
+        "id": 23,
+        "chapter_hit@5": true,
+        "subsection_hit@5": null,
+        "top": [
+          "all-employee-handbook#11-information-security-and-data-privacy",
+          "all-employee-handbook#16-diversity-equity-and-inclusion",
+          "all-employee-handbook#14-intellectual-property-and-confidentiality",
+          "all-employee-handbook#25-glossary",
+          "all-employee-handbook#3-employment-basics"
+        ],
+        "avg_chunk_words": 494
+      },
+      {
+        "id": 24,
+        "chapter_hit@5": true,
+        "subsection_hit@5": null,
+        "top": [
+          "all-employee-handbook#19-on-call-and-out-of-hours-support",
+          "all-employee-handbook#25-glossary",
+          "all-employee-handbook#21-relocation-and-business-travel",
+          "all-incident-runbook#incident-commander",
+          "all-incident-runbook#response-times"
+        ],
+        "avg_chunk_words": 307
+      },
+      {
+        "id": 25,
+        "chapter_hit@5": true,
+        "subsection_hit@5": null,
+        "top": [
+          "all-employee-handbook#20-recruitment-referrals-and-internal-mobility",
+          "all-employee-handbook#7-learning-and-development",
+          "all-employee-handbook#18-leaving-the-company",
+          "all-employee-handbook#21-relocation-and-business-travel",
+          "all-employee-handbook#23-culture-events-and-community"
+        ],
+        "avg_chunk_words": 446
+      },
+      {
+        "id": 26,
+        "chapter_hit@5": true,
+        "subsection_hit@5": null,
+        "top": [
+          "all-employee-handbook#21-relocation-and-business-travel",
+          "all-employee-handbook#18-leaving-the-company",
+          "all-employee-handbook#20-recruitment-referrals-and-internal-mobility",
+          "all-employee-handbook#26-frequently-asked-questions",
+          "all-employee-handbook#8-benefits-and-wellbeing"
+        ],
+        "avg_chunk_words": 485
+      },
+      {
+        "id": 27,
+        "chapter_hit@5": true,
+        "subsection_hit@5": null,
+        "top": [
+          "all-employee-handbook#22-office-guides",
+          "all-employee-handbook#8-benefits-and-wellbeing",
+          "all-employee-handbook#1-welcome-and-company-overview",
+          "all-employee-handbook#10-health-safety-and-wellbeing-at-work",
+          "all-employee-handbook#26-frequently-asked-questions"
+        ],
+        "avg_chunk_words": 508
+      },
+      {
+        "id": 28,
+        "chapter_hit@5": true,
+        "subsection_hit@5": null,
+        "top": [
+          "all-employee-handbook#23-culture-events-and-community",
+          "all-employee-handbook#26-frequently-asked-questions",
+          "all-employee-handbook#7-learning-and-development",
+          "all-employee-handbook#20-recruitment-referrals-and-internal-mobility",
+          "all-office-holiday-list#company-holidays"
+        ],
+        "avg_chunk_words": 370
+      },
+      {
+        "id": 29,
+        "chapter_hit@5": true,
+        "subsection_hit@5": null,
+        "top": [
+          "all-employee-handbook#24-a-guide-for-people-managers",
+          "all-employee-handbook#4-onboarding-your-first-90-days",
+          "all-employee-handbook#20-recruitment-referrals-and-internal-mobility",
+          "all-employee-handbook#7-learning-and-development",
+          "all-employee-handbook#18-leaving-the-company"
+        ],
+        "avg_chunk_words": 483
+      },
+      {
+        "id": 30,
+        "chapter_hit@5": true,
+        "subsection_hit@5": null,
+        "top": [
+          "all-employee-handbook#18-leaving-the-company",
+          "all-employee-handbook#20-recruitment-referrals-and-internal-mobility",
+          "all-employee-handbook#3-employment-basics",
+          "all-employee-handbook#14-intellectual-property-and-confidentiality",
+          "all-employee-handbook#1-welcome-and-company-overview"
+        ],
+        "avg_chunk_words": 491
+      },
+      {
+        "id": 31,
+        "chapter_hit@5": true,
+        "subsection_hit@5": null,
+        "top": [
+          "all-incident-runbook#post-incident-review",
+          "all-employee-handbook#18-leaving-the-company",
+          "all-incident-runbook#response-times",
+          "all-employee-handbook#17-raising-concerns-and-resolving-disagreements",
+          "all-employee-handbook#12-communication-and-collaboration"
+        ],
+        "avg_chunk_words": 263
+      },
+      {
+        "id": 32,
+        "chapter_hit@5": true,
+        "subsection_hit@5": null,
+        "top": [
+          "all-employee-handbook#18-leaving-the-company",
+          "all-employee-handbook#24-a-guide-for-people-managers",
+          "all-employee-handbook#4-onboarding-your-first-90-days",
+          "all-employee-handbook#20-recruitment-referrals-and-internal-mobility",
+          "all-employee-handbook#3-employment-basics"
+        ],
+        "avg_chunk_words": 540
+      },
+      {
+        "id": 33,
+        "chapter_hit@5": true,
+        "subsection_hit@5": null,
+        "top": [
+          "all-it-security-handbook#devices",
+          "all-employee-handbook#9-equipment-and-workspace",
+          "all-incident-runbook#post-incident-review",
+          "all-employee-handbook#11-information-security-and-data-privacy",
+          "all-employee-handbook#26-frequently-asked-questions"
+        ],
+        "avg_chunk_words": 322
+      },
+      {
+        "id": 34,
+        "chapter_hit@5": true,
+        "subsection_hit@5": null,
+        "top": [
+          "all-employee-handbook#3-employment-basics",
+          "all-employee-handbook#20-recruitment-referrals-and-internal-mobility",
+          "all-employee-handbook#24-a-guide-for-people-managers",
+          "all-employee-handbook#17-raising-concerns-and-resolving-disagreements",
+          "all-employee-handbook#4-onboarding-your-first-90-days"
+        ],
+        "avg_chunk_words": 533
+      },
+      {
+        "id": 35,
+        "chapter_hit@5": true,
+        "subsection_hit@5": null,
+        "top": [
+          "all-incident-runbook#escalation",
+          "all-employee-handbook#13-working-with-customers",
+          "all-incident-runbook#response-times",
+          "all-incident-runbook#severity-levels",
+          "all-incident-runbook#incident-commander"
+        ],
+        "avg_chunk_words": 86
+      }
+    ],
+    "answer_facts_ok": 0.8571428571428571,
+    "exact_subsection_cited": 0.09523809523809523,
+    "agent_rows": [
+      {
+        "id": 15,
+        "facts_ok": true,
+        "exact_subsection_cited": false,
+        "cited": [
+          "all-employee-handbook#5-remote-and-hybrid-working"
+        ],
+        "answer": "You may work from another country for a maximum of 20 working days per calendar year, and you must request it at least 30 days in advance through the HR portal. The People team must approve it before you travel; working abroad without approval is treated as a breach of the handbook.\n\nSources: Employee Handbook 2026 (v4.0) › 5. Remote and Hybrid Working"
+      },
+      {
+        "id": 16,
+        "facts_ok": true,
+        "exact_subsection_cited": false,
+        "cited": [
+          "all-employee-handbook#5-remote-and-hybrid-working"
+        ],
+        "answer": "New hybrid and remote employees receive a one-time home office stipend of 500 USD to buy a desk, chair or other equipment. Separately, the Company reimburses internet costs of up to 30 USD per month for employees who work from home at least two days per week, with receipts submitted through the expense system.\n\nSources: Employee Handbook 2026 (v4.0) › 5. Remote and Hybrid Working"
+      },
+      {
+        "id": 17,
+        "facts_ok": true,
+        "exact_subsection_cited": false,
+        "cited": [
+          "all-employee-handbook#6-performance-management"
+        ],
+        "answer": "A Performance Improvement Plan lasts 60 days and includes a check-in every two weeks. It can be extended once by up to 30 days if needed; otherwise it is closed after successful completion or moves to a formal process managed by the People team.\n\nSources: Employee Handbook 2026 (v4.0) › 6. Performance Management"
+      },
+      {
+        "id": 18,
+        "facts_ok": false,
+        "exact_subsection_cited": false,
+        "cited": [],
+        "answer": "I don't know. I couldn't find an answer to that in the documents available to you."
+      },
+      {
+        "id": 19,
+        "facts_ok": false,
+        "exact_subsection_cited": false,
+        "cited": [],
+        "answer": "I don't know. I couldn't find an answer to that in the documents available to you."
+      },
+      {
+        "id": 20,
+        "facts_ok": true,
+        "exact_subsection_cited": false,
+        "cited": [
+          "all-employee-handbook#8-benefits-and-wellbeing"
+        ],
+        "answer": "The EAP offers free, confidential counselling to you and your immediate family, with up to 6 sessions per issue per year at no cost. The helpline is open 24 hours a day on extension 5100 or through the benefits portal.\n\nSources: Employee Handbook 2026 (v4.0) › 8. Benefits and Wellbeing"
+      },
+      {
+        "id": 21,
+        "facts_ok": true,
+        "exact_subsection_cited": false,
+        "cited": [
+          "all-employee-handbook#9-equipment-and-workspace"
+        ],
+        "answer": "Laptops are replaced every 36 months. Engineers and designers who need higher specifications may be eligible for a refresh at 24 months, with manager approval.\n\nSources: Employee Handbook 2026 (v4.0) › 9. Equipment and Workspace"
+      },
+      {
+        "id": 22,
+        "facts_ok": true,
+        "exact_subsection_cited": false,
+        "cited": [
+          "all-employee-handbook#10-health-safety-and-wellbeing-at-work",
+          "all-employee-handbook#22-office-guides"
+        ],
+        "answer": "The Pune office assembly point is the garden opposite the main entrance; this is the small outdoor garden that doubles as the assembly point. Do not return to the building until security gives the all-clear.\n\nSources: Employee Handbook 2026 (v4.0) › 10. Health, Safety and Wellbeing at Work; Employee Handbook 2026 (v4.0) › 22. Office Guides"
+      },
+      {
+        "id": 23,
+        "facts_ok": true,
+        "exact_subsection_cited": false,
+        "cited": [
+          "all-employee-handbook#11-information-security-and-data-privacy"
+        ],
+        "answer": "Compensation data is classified as Restricted, the highest sensitivity level, with access limited to named people. Access is logged and reviewed, and it must never be copied to personal devices.\n\nSources: Employee Handbook 2026 (v4.0) › 11. Information Security and Data Privacy"
+      },
+      {
+        "id": 24,
+        "facts_ok": true,
+        "exact_subsection_cited": false,
+        "cited": [
+          "all-employee-handbook#19-on-call-and-out-of-hours-support"
+        ],
+        "answer": "Employees on the rota receive an on-call allowance of 150 USD for each full week on call. If you are called out and work more than 2 hours outside your normal hours during a shift, you also receive 4 hours of time off in lieu, to be taken within 30 days; call-outs on a public holiday instead earn the standard compensatory day described in Section 3.4.\n\nSources: Employee Handbook 2026 (v4.0) › 19. On-Call and Out-of-Hours Support"
+      },
+      {
+        "id": 25,
+        "facts_ok": true,
+        "exact_subsection_cited": false,
+        "cited": [
+          "all-employee-handbook#20-recruitment-referrals-and-internal-mobility"
+        ],
+        "answer": "If you refer a candidate who is hired, you receive a referral bonus of 1,500 USD, paid after the new hire completes probation. It is not paid for roles in your own reporting line, for senior leadership hires, or for recruiters, and referrals must be submitted through the HR portal before the candidate applies.\n\nSources: Employee Handbook 2026 (v4.0) › 20. Recruitment, Referrals and Internal Mobility"
+      },
+      {
+        "id": 26,
+        "facts_ok": true,
+        "exact_subsection_cited": false,
+        "cited": [
+          "all-employee-handbook#21-relocation-and-business-travel"
+        ],
+        "answer": "For a Company-requested international move, the relocation lump sum is 8,000 USD, paid in the first payroll after the move. If you leave the Company within 12 months of a Company-requested relocation, you must repay a portion of the lump sum, reducing month by month, with details set out in the relocation letter you sign before the relocation begins.\n\nSources: Employee Handbook 2026 (v4.0) › 21. Relocation and Business Travel"
+      },
+      {
+        "id": 27,
+        "facts_ok": true,
+        "exact_subsection_cited": false,
+        "cited": [
+          "all-employee-handbook#22-office-guides"
+        ],
+        "answer": "The Singapore office has no cafeteria, so employees receive a monthly meal voucher of 200 USD instead.\n\nSources: Employee Handbook 2026 (v4.0) › 22. Office Guides"
+      },
+      {
+        "id": 28,
+        "facts_ok": true,
+        "exact_subsection_cited": false,
+        "cited": [
+          "all-employee-handbook#23-culture-events-and-community"
+        ],
+        "answer": "Each employee can take 2 paid volunteering days per year to help a charity or community project; these are agreed in advance with your manager and do not count as annual leave or learning days. The Company matches charitable donations up to 250 USD per employee per year.\n\nSources: Employee Handbook 2026 (v4.0) › 23. Culture, Events and Community"
+      },
+      {
+        "id": 29,
+        "facts_ok": true,
+        "exact_subsection_cited": false,
+        "cited": [
+          "all-employee-handbook#24-a-guide-for-people-managers"
+        ],
+        "answer": "Everyone who becomes a people manager must complete the Manager Essentials programme within 60 days. The training must be refreshed every 24 months, and managers are also expected to attend a quarterly managers' forum.\n\nSources: Employee Handbook 2026 (v4.0) › 24. A Guide for People Managers"
+      },
+      {
+        "id": 30,
+        "facts_ok": false,
+        "exact_subsection_cited": false,
+        "cited": [],
+        "answer": "I don't know. I couldn't find an answer to that in the documents available to you."
+      },
+      {
+        "id": 31,
+        "facts_ok": true,
+        "exact_subsection_cited": true,
+        "cited": [
+          "all-incident-runbook#post-incident-review"
+        ],
+        "answer": "A written post-incident review is required within 5 working days, and this applies to every Severity 1 and Severity 2 incident.\n\nSources: Incident Response Runbook (v2.0) › Post-Incident Review"
+      },
+      {
+        "id": 32,
+        "facts_ok": true,
+        "exact_subsection_cited": false,
+        "cited": [
+          "all-employee-handbook#3-employment-basics"
+        ],
+        "answer": "A confirmed people manager has a notice period of 90 days, both for notice from the employee and from the Company; it applies to both resignations and terminations without cause. Notice must be given in writing, and the Company may ask you to work the full period or, at its discretion, release you earlier and pay in lieu of notice.\n\nSources: Employee Handbook 2026 (v4.0) › 3. Employment Basics"
+      },
+      {
+        "id": 33,
+        "facts_ok": true,
+        "exact_subsection_cited": false,
+        "cited": [
+          "all-employee-handbook#11-information-security-and-data-privacy",
+          "all-employee-handbook#26-frequently-asked-questions",
+          "all-it-security-handbook#devices"
+        ],
+        "answer": "A lost or stolen laptop must be reported to the IT helpdesk on extension 5000 within 1 hour. An accident or near miss must be reported to Facilities within 24 hours.\n\nSources: IT Security Handbook (v2.2) › Devices; Employee Handbook 2026 (v4.0) › 11. Information Security and Data Privacy; Employee Handbook 2026 (v4.0) › 26. Frequently Asked Questions"
+      },
+      {
+        "id": 34,
+        "facts_ok": true,
+        "exact_subsection_cited": false,
+        "cited": [
+          "all-employee-handbook#3-employment-basics"
+        ],
+        "answer": "Employees who join as people managers have a probation period of 6 months (compared with 3 months for other new employees). At the day 85 review, the manager may recommend confirming employment, extending probation by up to 3 months, or ending employment.\n\nSources: Employee Handbook 2026 (v4.0) › 3. Employment Basics"
+      },
+      {
+        "id": 35,
+        "facts_ok": true,
+        "exact_subsection_cited": true,
+        "cited": [
+          "all-incident-runbook#escalation"
+        ],
+        "answer": "If a Severity 1 alert is not acknowledged within 10 minutes, it escalates automatically to the engineering manager (the same rule applies to Severity 2 alerts).\n\nSources: Incident Response Runbook (v2.0) › Escalation"
+      }
+    ],
+    "llm_usage": {
+      "calls": 63,
+      "input_tokens": 106771,
+      "output_tokens": 2965
+    }
+  },
+  "subsection": {
+    "chapter_hit@5": 1.0,
+    "subsection_hit@5": 1.0,
+    "avg_chunk_words": 73,
+    "retrieval_rows": [
+      {
+        "id": 15,
+        "chapter_hit@5": true,
+        "subsection_hit@5": true,
+        "top": [
+          "all-employee-handbook#5-3-working-from-another-location",
+          "all-employee-handbook#26-1-working-arrangements",
+          "all-employee-handbook#21-4-visas-and-immigration",
+          "all-employee-handbook#4-1-before-day-one",
+          "all-employee-handbook#27-4-appendix-d-quick-reference-of-key-numbers"
+        ],
+        "avg_chunk_words": 99
+      },
+      {
+        "id": 16,
+        "chapter_hit@5": true,
+        "subsection_hit@5": true,
+        "top": [
+          "all-employee-handbook#5-4-home-office-support",
+          "all-employee-handbook#26-1-working-arrangements",
+          "all-employee-handbook#25-1-common-terms",
+          "all-employee-handbook#22-3-singapore-office",
+          "all-employee-handbook#21-2-relocation-package"
+        ],
+        "avg_chunk_words": 127
+      },
+      {
+        "id": 17,
+        "chapter_hit@5": true,
+        "subsection_hit@5": true,
+        "top": [
+          "all-employee-handbook#6-6-performance-improvement-plans",
+          "all-employee-handbook#24-8-handling-underperformance",
+          "all-employee-handbook#26-4-people-processes",
+          "all-employee-handbook#20-5-offers-and-references",
+          "all-employee-handbook#18-2-handover"
+        ],
+        "avg_chunk_words": 71
+      },
+      {
+        "id": 18,
+        "chapter_hit@5": true,
+        "subsection_hit@5": true,
+        "top": [
+          "all-employee-handbook#7-4-tuition-support-for-degrees",
+          "all-employee-handbook#18-4-final-pay-and-settlement",
+          "all-employee-handbook#21-3-repayment",
+          "all-employee-handbook#26-2-pay-benefits-and-learning",
+          "all-employee-handbook#7-1-annual-learning-budget"
+        ],
+        "avg_chunk_words": 72
+      },
+      {
+        "id": 19,
+        "chapter_hit@5": true,
+        "subsection_hit@5": true,
+        "top": [
+          "all-employee-handbook#8-3-retirement-savings",
+          "all-employee-handbook#26-2-pay-benefits-and-learning",
+          "all-employee-handbook#25-1-common-terms",
+          "all-employee-handbook#8-8-financial-wellbeing",
+          "all-employee-handbook#18-6-benefits-after-leaving"
+        ],
+        "avg_chunk_words": 123
+      },
+      {
+        "id": 20,
+        "chapter_hit@5": true,
+        "subsection_hit@5": true,
+        "top": [
+          "all-employee-handbook#8-5-employee-assistance-programme",
+          "all-employee-handbook#26-2-pay-benefits-and-learning",
+          "all-employee-handbook#27-3-appendix-c-revision-history",
+          "all-employee-handbook#8-8-financial-wellbeing",
+          "all-employee-handbook#7-3-internal-training"
+        ],
+        "avg_chunk_words": 75
+      },
+      {
+        "id": 21,
+        "chapter_hit@5": true,
+        "subsection_hit@5": true,
+        "top": [
+          "all-employee-handbook#9-2-laptop-refresh",
+          "all-employee-handbook#9-3-looking-after-equipment",
+          "all-it-security-handbook#devices",
+          "all-employee-handbook#9-1-what-you-receive",
+          "all-employee-handbook#11-3-lost-or-stolen-devices"
+        ],
+        "avg_chunk_words": 49
+      },
+      {
+        "id": 22,
+        "chapter_hit@5": true,
+        "subsection_hit@5": true,
+        "top": [
+          "all-employee-handbook#22-2-pune-office",
+          "all-employee-handbook#10-3-assembly-points",
+          "all-employee-handbook#8-6-cafeteria-and-refreshments",
+          "all-employee-handbook#22-6-parking-and-commuting",
+          "all-employee-handbook#1-2-who-we-are"
+        ],
+        "avg_chunk_words": 53
+      },
+      {
+        "id": 23,
+        "chapter_hit@5": true,
+        "subsection_hit@5": true,
+        "top": [
+          "all-employee-handbook#11-5-data-classification",
+          "all-employee-handbook#16-3-pay-equity",
+          "all-employee-handbook#24-10-managing-pay-and-promotion-conversations",
+          "all-employee-handbook#11-6-personal-data-and-privacy",
+          "all-employee-handbook#14-1-what-the-company-owns"
+        ],
+        "avg_chunk_words": 71
+      },
+      {
+        "id": 24,
+        "chapter_hit@5": true,
+        "subsection_hit@5": true,
+        "top": [
+          "all-employee-handbook#19-4-on-call-allowance",
+          "all-employee-handbook#19-5-rest-after-a-night-call-out",
+          "all-employee-handbook#19-6-being-ready-for-a-shift",
+          "all-employee-handbook#19-1-why-we-have-on-call",
+          "all-employee-handbook#19-9-looking-after-on-call-staff"
+        ],
+        "avg_chunk_words": 54
+      },
+      {
+        "id": 25,
+        "chapter_hit@5": true,
+        "subsection_hit@5": true,
+        "top": [
+          "all-employee-handbook#20-3-the-referral-programme",
+          "all-employee-handbook#18-4-final-pay-and-settlement",
+          "all-employee-handbook#26-2-pay-benefits-and-learning",
+          "all-employee-handbook#21-2-relocation-package",
+          "all-employee-handbook#8-4-wellness-allowance"
+        ],
+        "avg_chunk_words": 71
+      },
+      {
+        "id": 26,
+        "chapter_hit@5": true,
+        "subsection_hit@5": true,
+        "top": [
+          "all-employee-handbook#21-3-repayment",
+          "all-employee-handbook#21-2-relocation-package",
+          "all-employee-handbook#21-4-visas-and-immigration",
+          "all-employee-handbook#18-4-final-pay-and-settlement",
+          "all-employee-handbook#21-6-expenses-while-travelling"
+        ],
+        "avg_chunk_words": 53
+      },
+      {
+        "id": 27,
+        "chapter_hit@5": true,
+        "subsection_hit@5": true,
+        "top": [
+          "all-employee-handbook#8-6-cafeteria-and-refreshments",
+          "all-employee-handbook#22-3-singapore-office",
+          "all-employee-handbook#22-2-pune-office",
+          "all-employee-handbook#22-1-bengaluru-headquarters",
+          "all-employee-handbook#10-3-assembly-points"
+        ],
+        "avg_chunk_words": 60
+      },
+      {
+        "id": 28,
+        "chapter_hit@5": true,
+        "subsection_hit@5": true,
+        "top": [
+          "all-employee-handbook#23-5-volunteering",
+          "all-employee-handbook#26-2-pay-benefits-and-learning",
+          "all-employee-handbook#7-2-learning-days",
+          "all-employee-handbook#18-4-final-pay-and-settlement",
+          "all-employee-handbook#4-3-the-onboarding-buddy"
+        ],
+        "avg_chunk_words": 67
+      },
+      {
+        "id": 29,
+        "chapter_hit@5": true,
+        "subsection_hit@5": true,
+        "top": [
+          "all-employee-handbook#24-2-manager-essentials-training",
+          "all-employee-handbook#4-5-mandatory-training-schedule",
+          "all-employee-handbook#4-2-your-first-week",
+          "all-employee-handbook#20-6-internal-transfers",
+          "all-employee-handbook#4-4-the-30-60-90-plan"
+        ],
+        "avg_chunk_words": 66
+      },
+      {
+        "id": 30,
+        "chapter_hit@5": true,
+        "subsection_hit@5": true,
+        "top": [
+          "all-employee-handbook#18-8-redundancy-and-restructuring",
+          "all-employee-handbook#3-6-notice-periods",
+          "all-employee-handbook#18-7-references-and-alumni",
+          "all-employee-handbook#18-4-final-pay-and-settlement",
+          "all-employee-handbook#20-6-internal-transfers"
+        ],
+        "avg_chunk_words": 63
+      },
+      {
+        "id": 31,
+        "chapter_hit@5": true,
+        "subsection_hit@5": true,
+        "top": [
+          "all-incident-runbook#post-incident-review",
+          "all-employee-handbook#19-8-after-the-incident",
+          "all-employee-handbook#24-11-leading-during-incidents-and-change",
+          "all-employee-handbook#17-4-formal-grievances",
+          "all-employee-handbook#10-6-reporting-accidents-and-near-misses"
+        ],
+        "avg_chunk_words": 49
+      },
+      {
+        "id": 32,
+        "chapter_hit@5": true,
+        "subsection_hit@5": true,
+        "top": [
+          "all-employee-handbook#3-6-notice-periods",
+          "all-employee-handbook#27-4-appendix-d-quick-reference-of-key-numbers",
+          "all-employee-handbook#3-5-probation",
+          "all-employee-handbook#26-4-people-processes",
+          "all-employee-handbook#24-5-approvals-and-response-times"
+        ],
+        "avg_chunk_words": 100
+      },
+      {
+        "id": 33,
+        "chapter_hit@5": true,
+        "subsection_hit@5": true,
+        "top": [
+          "all-employee-handbook#26-3-security-and-safety",
+          "all-employee-handbook#9-3-looking-after-equipment",
+          "all-employee-handbook#11-3-lost-or-stolen-devices",
+          "all-it-security-handbook#devices",
+          "all-employee-handbook#10-6-reporting-accidents-and-near-misses"
+        ],
+        "avg_chunk_words": 57
+      },
+      {
+        "id": 34,
+        "chapter_hit@5": true,
+        "subsection_hit@5": true,
+        "top": [
+          "all-employee-handbook#3-5-probation",
+          "all-employee-handbook#26-4-people-processes",
+          "all-employee-handbook#20-6-internal-transfers",
+          "all-employee-handbook#3-6-notice-periods",
+          "all-employee-handbook#27-4-appendix-d-quick-reference-of-key-numbers"
+        ],
+        "avg_chunk_words": 100
+      },
+      {
+        "id": 35,
+        "chapter_hit@5": true,
+        "subsection_hit@5": true,
+        "top": [
+          "all-incident-runbook#escalation",
+          "all-employee-handbook#13-6-escalating-service-incidents",
+          "all-incident-runbook#response-times",
+          "all-employee-handbook#19-3-response-commitments",
+          "all-incident-runbook#severity-levels"
+        ],
+        "avg_chunk_words": 46
+      }
+    ],
+    "answer_facts_ok": 1.0,
+    "exact_subsection_cited": 1.0,
+    "agent_rows": [
+      {
+        "id": 15,
+        "facts_ok": true,
+        "exact_subsection_cited": true,
+        "cited": [
+          "all-employee-handbook#5-3-working-from-another-location"
+        ],
+        "answer": "You may work from another country for a maximum of 20 working days per calendar year. You must request it at least 30 days in advance through the HR portal, and the People team must approve it before you travel.\n\nSources: Employee Handbook 2026 (v4.0) › 5. Remote and Hybrid Working > 5.3 Working from Another Location"
+      },
+      {
+        "id": 16,
+        "facts_ok": true,
+        "exact_subsection_cited": true,
+        "cited": [
+          "all-employee-handbook#5-4-home-office-support"
+        ],
+        "answer": "New hybrid and remote employees receive a one-time home office stipend of 500 USD to buy a desk, chair or other equipment. In addition, the Company reimburses internet costs of up to 30 USD per month for employees who work from home at least two days per week, with receipts submitted through the expense system.\n\nSources: Employee Handbook 2026 (v4.0) › 5. Remote and Hybrid Working > 5.4 Home Office Support"
+      },
+      {
+        "id": 17,
+        "facts_ok": true,
+        "exact_subsection_cited": true,
+        "cited": [
+          "all-employee-handbook#6-6-performance-improvement-plans"
+        ],
+        "answer": "A Performance Improvement Plan lasts 60 days and includes a check-in every two weeks. It can end in successful completion, a one-time extension of up to 30 days, or a move to a formal process managed by the People team.\n\nSources: Employee Handbook 2026 (v4.0) › 6. Performance Management > 6.6 Performance Improvement Plans"
+      },
+      {
+        "id": 18,
+        "facts_ok": true,
+        "exact_subsection_cited": true,
+        "cited": [
+          "all-employee-handbook#7-4-tuition-support-for-degrees"
+        ],
+        "answer": "The Company reimburses 75% of tuition fees, up to 3,000 USD per calendar year, for part-time degrees directly relevant to your role or an agreed career path, provided you get written approval from your manager and the People team before enrolling. You must repay the tuition support for a course if you leave the Company within 12 months of completing that course.\n\nSources: Employee Handbook 2026 (v4.0) › 7. Learning and Development > 7.4 Tuition Support for Degrees"
+      },
+      {
+        "id": 19,
+        "facts_ok": true,
+        "exact_subsection_cited": true,
+        "cited": [
+          "all-employee-handbook#8-3-retirement-savings"
+        ],
+        "answer": "The Company matches your retirement savings contributions at 100% up to 5% of your base salary, and matching contributions vest immediately. You are eligible to join from the first day of the month after you complete probation.\n\nSources: Employee Handbook 2026 (v4.0) › 8. Benefits and Wellbeing > 8.3 Retirement Savings"
+      },
+      {
+        "id": 20,
+        "facts_ok": true,
+        "exact_subsection_cited": true,
+        "cited": [
+          "all-employee-handbook#8-5-employee-assistance-programme"
+        ],
+        "answer": "The EAP offers up to 6 free, confidential counselling sessions per issue per year at no cost, available to you and your immediate family.\n\nSources: Employee Handbook 2026 (v4.0) › 8. Benefits and Wellbeing > 8.5 Employee Assistance Programme"
+      },
+      {
+        "id": 21,
+        "facts_ok": true,
+        "exact_subsection_cited": true,
+        "cited": [
+          "all-employee-handbook#9-2-laptop-refresh"
+        ],
+        "answer": "Laptops are replaced every 36 months. Engineers and designers who need higher specifications may be eligible for a refresh at 24 months, with manager approval. Old laptops are collected by IT and securely wiped, so do not reset or sell them yourself.\n\nSources: Employee Handbook 2026 (v4.0) › 9. Equipment and Workspace > 9.2 Laptop Refresh"
+      },
+      {
+        "id": 22,
+        "facts_ok": true,
+        "exact_subsection_cited": true,
+        "cited": [
+          "all-employee-handbook#10-3-assembly-points",
+          "all-employee-handbook#22-2-pune-office"
+        ],
+        "answer": "The Pune office assembly point is the garden opposite the main entrance; this small outdoor garden doubles as the assembly point. Do not return to the building until security gives the all-clear.\n\nSources: Employee Handbook 2026 (v4.0) › 10. Health, Safety and Wellbeing at Work > 10.3 Assembly Points; Employee Handbook 2026 (v4.0) › 22. Office Guides > 22.2 Pune Office"
+      },
+      {
+        "id": 23,
+        "facts_ok": true,
+        "exact_subsection_cited": true,
+        "cited": [
+          "all-employee-handbook#11-5-data-classification"
+        ],
+        "answer": "Compensation data is classified as Restricted, the highest sensitivity level, with access limited to named people. Handling rules: access is logged and reviewed, and it must never be copied to personal devices.\n\nSources: Employee Handbook 2026 (v4.0) › 11. Information Security and Data Privacy > 11.5 Data Classification"
+      },
+      {
+        "id": 24,
+        "facts_ok": true,
+        "exact_subsection_cited": true,
+        "cited": [
+          "all-employee-handbook#19-4-on-call-allowance"
+        ],
+        "answer": "Employees on the rota receive an on-call allowance of 150 USD for each full week on call. If you are called out and work more than 2 hours outside your normal hours during a shift, you also get 4 hours of time off in lieu, which must be taken within 30 days. Call-outs on a public holiday earn the standard compensatory day described in Section 3.4 instead.\n\nSources: Employee Handbook 2026 (v4.0) › 19. On-Call and Out-of-Hours Support > 19.4 On-Call Allowance"
+      },
+      {
+        "id": 25,
+        "facts_ok": true,
+        "exact_subsection_cited": true,
+        "cited": [
+          "all-employee-handbook#20-3-the-referral-programme"
+        ],
+        "answer": "The referral bonus is 1,500 USD for referring a candidate who is hired, and it is paid after the new hire completes probation. Bonuses are not paid for roles in your own reporting line, for senior leadership hires, or for recruiters. Referrals must be submitted through the HR portal before the candidate applies.\n\nSources: Employee Handbook 2026 (v4.0) › 20. Recruitment, Referrals and Internal Mobility > 20.3 The Referral Programme"
+      },
+      {
+        "id": 26,
+        "facts_ok": true,
+        "exact_subsection_cited": true,
+        "cited": [
+          "all-employee-handbook#21-2-relocation-package",
+          "all-employee-handbook#21-3-repayment"
+        ],
+        "answer": "For a Company-requested international move, the relocation lump sum is 8,000 USD, paid in the first payroll after the move. If you leave the Company within 12 months of a Company-requested relocation, you must repay a portion of the lump sum, reducing month by month, as set out in the relocation letter you must sign before the relocation begins.\n\nSources: Employee Handbook 2026 (v4.0) › 21. Relocation and Business Travel > 21.2 Relocation Package; Employee Handbook 2026 (v4.0) › 21. Relocation and Business Travel > 21.3 Repayment"
+      },
+      {
+        "id": 27,
+        "facts_ok": true,
+        "exact_subsection_cited": true,
+        "cited": [
+          "all-employee-handbook#22-3-singapore-office",
+          "all-employee-handbook#8-6-cafeteria-and-refreshments"
+        ],
+        "answer": "The Singapore office has no cafeteria, so employees receive a monthly meal voucher of 200 USD instead. Tea, coffee, fruit and water are free in every office.\n\nSources: Employee Handbook 2026 (v4.0) › 22. Office Guides > 22.3 Singapore Office; Employee Handbook 2026 (v4.0) › 8. Benefits and Wellbeing > 8.6 Cafeteria and Refreshments"
+      },
+      {
+        "id": 28,
+        "facts_ok": true,
+        "exact_subsection_cited": true,
+        "cited": [
+          "all-employee-handbook#23-5-volunteering"
+        ],
+        "answer": "Each employee can take 2 paid volunteering days per year to help a charity or community project; these are agreed in advance with your manager and do not count as annual leave or learning days. The Company also matches charitable donations up to 250 USD per employee per year.\n\nSources: Employee Handbook 2026 (v4.0) › 23. Culture, Events and Community > 23.5 Volunteering"
+      },
+      {
+        "id": 29,
+        "facts_ok": true,
+        "exact_subsection_cited": true,
+        "cited": [
+          "all-employee-handbook#24-2-manager-essentials-training"
+        ],
+        "answer": "Everyone who becomes a people manager must complete the Manager Essentials programme within 60 days. Managers then refresh the training every 24 months and are expected to attend a quarterly managers' forum.\n\nSources: Employee Handbook 2026 (v4.0) › 24. A Guide for People Managers > 24.2 Manager Essentials Training"
+      },
+      {
+        "id": 30,
+        "facts_ok": true,
+        "exact_subsection_cited": true,
+        "cited": [
+          "all-employee-handbook#18-8-redundancy-and-restructuring"
+        ],
+        "answer": "In a restructuring, eligible affected employees receive a severance payment of 2 weeks of base salary for every full year of service. They also receive at least the notice in their contract and support with job searching, after the Company has consulted them, looked for alternatives first and used fair selection criteria.\n\nSources: Employee Handbook 2026 (v4.0) › 18. Leaving the Company > 18.8 Redundancy and Restructuring"
+      },
+      {
+        "id": 31,
+        "facts_ok": true,
+        "exact_subsection_cited": true,
+        "cited": [
+          "all-employee-handbook#19-8-after-the-incident",
+          "all-incident-runbook#post-incident-review"
+        ],
+        "answer": "A written post-incident review must be completed within 5 working days of every Severity 1 and Severity 2 incident.\n\nSources: Incident Response Runbook (v2.0) › Post-Incident Review; Employee Handbook 2026 (v4.0) › 19. On-Call and Out-of-Hours Support > 19.8 After the Incident"
+      },
+      {
+        "id": 32,
+        "facts_ok": true,
+        "exact_subsection_cited": true,
+        "cited": [
+          "all-employee-handbook#3-6-notice-periods"
+        ],
+        "answer": "A confirmed people manager has a notice period of 90 days, both from the employee and from the Company, applying to resignations and terminations without cause. Notice must be given in writing, and the Company may require the full period to be worked or, at its discretion, release you earlier with pay in lieu of notice.\n\nSources: Employee Handbook 2026 (v4.0) › 3. Employment Basics > 3.6 Notice Periods"
+      },
+      {
+        "id": 33,
+        "facts_ok": true,
+        "exact_subsection_cited": true,
+        "cited": [
+          "all-employee-handbook#10-6-reporting-accidents-and-near-misses",
+          "all-employee-handbook#11-3-lost-or-stolen-devices",
+          "all-it-security-handbook#devices"
+        ],
+        "answer": "A lost or stolen laptop must be reported to the IT helpdesk on extension 5000 within 1 hour. Any accident, injury or near miss must be reported to Facilities within 24 hours using the incident form, and serious injuries must be reported to the People team immediately.\n\nSources: Employee Handbook 2026 (v4.0) › 11. Information Security and Data Privacy > 11.3 Lost or Stolen Devices; IT Security Handbook (v2.2) › Devices; Employee Handbook 2026 (v4.0) › 10. Health, Safety and Wellbeing at Work > 10.6 Reporting Accidents and Near Misses"
+      },
+      {
+        "id": 34,
+        "facts_ok": true,
+        "exact_subsection_cited": true,
+        "cited": [
+          "all-employee-handbook#3-5-probation"
+        ],
+        "answer": "Employees who join as people managers have a probation period of 6 months (compared with 3 months for other new employees). At the day 85 review, probation may be confirmed, extended by up to 3 months, or employment may be ended, with the decision confirmed in writing before the probation end date.\n\nSources: Employee Handbook 2026 (v4.0) › 3. Employment Basics > 3.5 Probation"
+      },
+      {
+        "id": 35,
+        "facts_ok": true,
+        "exact_subsection_cited": true,
+        "cited": [
+          "all-employee-handbook#19-3-response-commitments",
+          "all-incident-runbook#escalation"
+        ],
+        "answer": "If a Severity 1 alert is not acknowledged within 10 minutes, it escalates automatically to the engineering manager. Note that the on-call engineer is expected to acknowledge a Severity 1 alert within 5 minutes, with status updates every 30 minutes.\n\nSources: Incident Response Runbook (v2.0) › Escalation; Employee Handbook 2026 (v4.0) › 19. On-Call and Out-of-Hours Support > 19.3 Response Commitments"
+      }
+    ],
+    "llm_usage": {
+      "calls": 63,
+      "input_tokens": 63366,
+      "output_tokens": 3134
+    }
+  }
+}
