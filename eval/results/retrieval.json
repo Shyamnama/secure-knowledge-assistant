@@ -1,0 +1,2855 @@
+{
+  "configs": {
+    "dense": {
+      "hit@1": 0.8857142857142857,
+      "hit@5": 1.0,
+      "all_groups@5": 1.0,
+      "mrr": 0.9342857142857144,
+      "latency_ms_median": 10.214552999968873,
+      "latency_ms_p90": 12.537808999695699,
+      "rows": [
+        {
+          "id": 1,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "hr-leave-policy#annual-leave",
+            "hr-leave-policy#sick-leave",
+            "hr-leave-policy#requesting-leave",
+            "all-employee-handbook#7-2-learning-days",
+            "all-employee-handbook#3-4-overtime-and-compensatory-time"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 2,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "hr-leave-policy#annual-leave",
+            "all-employee-handbook#18-2-handover",
+            "all-employee-handbook#7-2-learning-days",
+            "all-employee-handbook#24-12-when-a-team-member-leaves",
+            "hr-leave-policy#requesting-leave"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 3,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "hr-salary-bands#band-structure",
+            "hr-salary-bands#annual-bonus",
+            "hr-salary-bands#confidentiality",
+            "hr-salary-bands#salary-reviews",
+            "all-employee-handbook#26-2-pay-benefits-and-learning"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 4,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "hr-disciplinary-process#investigation",
+            "hr-leave-policy#requesting-leave",
+            "hr-disciplinary-process#appeals",
+            "all-incident-runbook#post-incident-review",
+            "all-employee-handbook#17-4-formal-grievances"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 5,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#11-3-lost-or-stolen-devices",
+            "all-it-security-handbook#devices",
+            "all-employee-handbook#9-3-looking-after-equipment",
+            "all-employee-handbook#26-3-security-and-safety",
+            "all-employee-handbook#9-2-laptop-refresh"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 6,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "finance-expense-policy#meal-allowance",
+            "finance-expense-policy#accommodation",
+            "all-employee-handbook#8-6-cafeteria-and-refreshments",
+            "all-employee-handbook#21-6-expenses-while-travelling",
+            "all-employee-handbook#21-2-relocation-package"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 7,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "finance-budget-approval#approval-limits",
+            "finance-budget-approval#vendor-quotes",
+            "finance-expense-policy#receipts-and-claims",
+            "finance-budget-approval#overspend",
+            "finance-audit-checklist#segregation-of-duties"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 8,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "finance-audit-checklist#record-retention",
+            "finance-expense-policy#receipts-and-claims",
+            "finance-audit-checklist#month-end-close",
+            "all-employee-handbook#11-6-personal-data-and-privacy",
+            "all-employee-handbook#20-5-offers-and-references"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 9,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "finance-expense-policy#air-travel",
+            "all-employee-handbook#21-5-business-travel-basics",
+            "all-employee-handbook#21-9-personal-travel-combined-with-business",
+            "all-employee-handbook#21-6-expenses-while-travelling",
+            "all-employee-handbook#21-8-time-zones-and-recovery"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 10,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-incident-runbook#response-times",
+            "all-incident-runbook#post-incident-review",
+            "all-incident-runbook#escalation",
+            "all-employee-handbook#19-8-after-the-incident",
+            "all-employee-handbook#13-6-escalating-service-incidents"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 11,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-office-holiday-list#office-hours",
+            "all-employee-handbook#3-2-standard-working-hours",
+            "all-employee-handbook#26-1-working-arrangements",
+            "all-office-holiday-list#year-end-shutdown",
+            "all-employee-handbook#22-9-facilities-requests"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 12,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-code-of-conduct#conflicts-of-interest",
+            "all-employee-handbook#17-6-conflicts-of-interest",
+            "all-employee-handbook#14-7-non-disclosure-agreements",
+            "all-employee-handbook#3-8-secondary-employment",
+            "all-employee-handbook#17-4-formal-grievances"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 13,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-it-security-handbook#passwords-and-access",
+            "all-employee-handbook#11-2-passwords-and-multi-factor-authentication",
+            "all-employee-handbook#26-3-security-and-safety",
+            "all-it-security-handbook#devices",
+            "all-employee-handbook#18-5-access-and-equipment"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 14,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-office-holiday-list#company-holidays",
+            "all-employee-handbook#27-3-appendix-c-revision-history",
+            "all-employee-handbook#23-3-annual-offsite",
+            "all-employee-handbook#7-2-learning-days",
+            "all-office-holiday-list#year-end-shutdown"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 15,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#5-3-working-from-another-location",
+            "all-employee-handbook#21-4-visas-and-immigration",
+            "all-employee-handbook#26-1-working-arrangements",
+            "all-employee-handbook#21-8-time-zones-and-recovery",
+            "all-employee-handbook#4-1-before-day-one"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 16,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#5-4-home-office-support",
+            "all-employee-handbook#26-2-pay-benefits-and-learning",
+            "all-employee-handbook#21-2-relocation-package",
+            "all-employee-handbook#7-1-annual-learning-budget",
+            "all-employee-handbook#8-1-health-insurance"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 17,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#6-6-performance-improvement-plans",
+            "all-employee-handbook#24-8-handling-underperformance",
+            "all-employee-handbook#26-4-people-processes",
+            "all-employee-handbook#6-3-the-review-cycle",
+            "all-employee-handbook#11-9-access-reviews"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 18,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#7-4-tuition-support-for-degrees",
+            "all-employee-handbook#21-3-repayment",
+            "all-employee-handbook#18-4-final-pay-and-settlement",
+            "all-employee-handbook#26-2-pay-benefits-and-learning",
+            "all-employee-handbook#7-1-annual-learning-budget"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 19,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#8-3-retirement-savings",
+            "all-employee-handbook#26-2-pay-benefits-and-learning",
+            "all-employee-handbook#18-7-references-and-alumni",
+            "all-employee-handbook#18-6-benefits-after-leaving",
+            "all-employee-handbook#25-1-common-terms"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 20,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#8-5-employee-assistance-programme",
+            "all-employee-handbook#26-2-pay-benefits-and-learning",
+            "all-employee-handbook#7-3-internal-training",
+            "all-employee-handbook#7-5-mentoring-programme",
+            "all-employee-handbook#8-7-family-support"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 21,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#9-2-laptop-refresh",
+            "all-employee-handbook#9-3-looking-after-equipment",
+            "all-employee-handbook#9-1-what-you-receive",
+            "all-it-security-handbook#devices",
+            "all-employee-handbook#11-3-lost-or-stolen-devices"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 22,
+          "part": "B",
+          "rank": 2,
+          "hit1": false,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#22-2-pune-office",
+            "all-employee-handbook#10-3-assembly-points",
+            "all-employee-handbook#22-1-bengaluru-headquarters",
+            "all-employee-handbook#8-6-cafeteria-and-refreshments",
+            "all-employee-handbook#1-2-who-we-are"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 23,
+          "part": "B",
+          "rank": 2,
+          "hit1": false,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#16-3-pay-equity",
+            "all-employee-handbook#11-5-data-classification",
+            "all-employee-handbook#6-8-recognition",
+            "all-employee-handbook#24-10-managing-pay-and-promotion-conversations",
+            "all-employee-handbook#6-4-rating-scale"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 24,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#19-4-on-call-allowance",
+            "all-employee-handbook#19-6-being-ready-for-a-shift",
+            "all-employee-handbook#19-9-looking-after-on-call-staff",
+            "all-employee-handbook#19-1-why-we-have-on-call",
+            "all-employee-handbook#19-2-how-the-rota-works"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 25,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#20-3-the-referral-programme",
+            "all-employee-handbook#26-2-pay-benefits-and-learning",
+            "all-employee-handbook#19-4-on-call-allowance",
+            "all-employee-handbook#8-4-wellness-allowance",
+            "all-employee-handbook#3-4-overtime-and-compensatory-time"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 26,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#21-2-relocation-package",
+            "all-employee-handbook#21-3-repayment",
+            "all-employee-handbook#21-6-expenses-while-travelling",
+            "all-employee-handbook#21-4-visas-and-immigration",
+            "all-employee-handbook#3-7-changes-to-your-role"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 27,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#22-3-singapore-office",
+            "all-employee-handbook#8-6-cafeteria-and-refreshments",
+            "all-employee-handbook#22-2-pune-office",
+            "all-employee-handbook#22-8-quiet-and-focus-spaces",
+            "all-employee-handbook#9-1-what-you-receive"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 28,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#23-5-volunteering",
+            "all-office-holiday-list#company-holidays",
+            "all-employee-handbook#24-5-approvals-and-response-times",
+            "all-employee-handbook#4-3-the-onboarding-buddy",
+            "all-employee-handbook#26-2-pay-benefits-and-learning"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 29,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#24-2-manager-essentials-training",
+            "all-employee-handbook#4-5-mandatory-training-schedule",
+            "all-employee-handbook#4-2-your-first-week",
+            "all-employee-handbook#24-5-approvals-and-response-times",
+            "all-employee-handbook#4-4-the-30-60-90-plan"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 30,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#18-8-redundancy-and-restructuring",
+            "all-employee-handbook#21-3-repayment",
+            "all-employee-handbook#18-7-references-and-alumni",
+            "all-employee-handbook#18-4-final-pay-and-settlement",
+            "all-employee-handbook#3-7-changes-to-your-role"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 31,
+          "part": "C",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-incident-runbook#post-incident-review",
+            "all-employee-handbook#19-8-after-the-incident",
+            "all-employee-handbook#10-6-reporting-accidents-and-near-misses",
+            "all-employee-handbook#17-4-formal-grievances",
+            "all-employee-handbook#13-4-handling-complaints"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 32,
+          "part": "C",
+          "rank": 5,
+          "hit1": false,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#24-5-approvals-and-response-times",
+            "all-employee-handbook#24-2-manager-essentials-training",
+            "all-employee-handbook#3-7-changes-to-your-role",
+            "all-employee-handbook#24-11-leading-during-incidents-and-change",
+            "all-employee-handbook#3-6-notice-periods"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 33,
+          "part": "C",
+          "rank": 2,
+          "hit1": false,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#9-3-looking-after-equipment",
+            "all-employee-handbook#11-3-lost-or-stolen-devices",
+            "all-employee-handbook#26-3-security-and-safety",
+            "all-it-security-handbook#devices",
+            "all-employee-handbook#10-6-reporting-accidents-and-near-misses"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 34,
+          "part": "C",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#3-5-probation",
+            "all-employee-handbook#26-4-people-processes",
+            "all-employee-handbook#24-2-manager-essentials-training",
+            "all-employee-handbook#24-5-approvals-and-response-times",
+            "all-employee-handbook#20-6-internal-transfers"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 35,
+          "part": "C",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-incident-runbook#escalation",
+            "all-employee-handbook#13-6-escalating-service-incidents",
+            "all-employee-handbook#19-8-after-the-incident",
+            "all-incident-runbook#response-times",
+            "all-incident-runbook#post-incident-review"
+          ],
+          "top_score": 0.016
+        }
+      ]
+    },
+    "bm25": {
+      "hit@1": 0.8,
+      "hit@5": 1.0,
+      "all_groups@5": 0.9714285714285714,
+      "mrr": 0.8904761904761905,
+      "latency_ms_median": 0.23714999997537234,
+      "latency_ms_p90": 0.31916700027068146,
+      "rows": [
+        {
+          "id": 1,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "hr-leave-policy#annual-leave",
+            "all-employee-handbook#26-2-pay-benefits-and-learning",
+            "all-office-holiday-list#year-end-shutdown",
+            "hr-leave-policy#sick-leave",
+            "all-employee-handbook#23-3-annual-offsite"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 2,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "hr-leave-policy#annual-leave",
+            "all-employee-handbook#7-2-learning-days",
+            "all-employee-handbook#7-1-annual-learning-budget",
+            "all-employee-handbook#18-2-handover",
+            "hr-leave-policy#sick-leave"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 3,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "hr-salary-bands#band-structure",
+            "hr-salary-bands#annual-bonus",
+            "all-office-holiday-list#notes-for-facilities-team",
+            "all-employee-handbook#16-7-inclusive-meetings-and-events",
+            "hr-salary-bands#salary-reviews"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 4,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "hr-disciplinary-process#investigation",
+            "all-employee-handbook#4-2-your-first-week",
+            "all-employee-handbook#17-7-disciplinary-matters",
+            "all-employee-handbook#17-2-no-retaliation",
+            "hr-salary-bands#confidentiality"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 5,
+          "part": "A",
+          "rank": 3,
+          "hit1": false,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#26-3-security-and-safety",
+            "all-employee-handbook#9-3-looking-after-equipment",
+            "all-it-security-handbook#devices",
+            "all-employee-handbook#11-3-lost-or-stolen-devices",
+            "all-employee-handbook#10-6-reporting-accidents-and-near-misses"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 6,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "finance-expense-policy#meal-allowance",
+            "all-employee-handbook#21-4-visas-and-immigration",
+            "all-employee-handbook#21-2-relocation-package",
+            "all-employee-handbook#8-4-wellness-allowance",
+            "all-employee-handbook#21-5-business-travel-basics"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 7,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "finance-budget-approval#vendor-quotes",
+            "finance-budget-approval#approval-limits",
+            "finance-budget-approval#annual-budget-cycle",
+            "finance-budget-approval#overspend",
+            "all-employee-handbook#24-5-approvals-and-response-times"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 8,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "finance-audit-checklist#record-retention",
+            "all-employee-handbook#8-8-financial-wellbeing",
+            "all-employee-handbook#11-5-data-classification",
+            "all-employee-handbook#19-7-incident-commander-duties",
+            "all-employee-handbook#11-6-personal-data-and-privacy"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 9,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "finance-expense-policy#air-travel",
+            "all-employee-handbook#21-6-expenses-while-travelling",
+            "all-employee-handbook#21-5-business-travel-basics",
+            "all-employee-handbook#21-7-travel-insurance",
+            "all-employee-handbook#21-9-personal-travel-combined-with-business"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 10,
+          "part": "A",
+          "rank": 3,
+          "hit1": false,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-incident-runbook#escalation",
+            "all-incident-runbook#post-incident-review",
+            "all-employee-handbook#19-3-response-commitments",
+            "all-incident-runbook#incident-commander",
+            "all-incident-runbook#severity-levels"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 11,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-office-holiday-list#office-hours",
+            "all-office-holiday-list#year-end-shutdown",
+            "all-employee-handbook#22-2-pune-office",
+            "all-employee-handbook#26-1-working-arrangements",
+            "all-employee-handbook#3-2-standard-working-hours"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 12,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-code-of-conduct#conflicts-of-interest",
+            "all-employee-handbook#17-6-conflicts-of-interest",
+            "all-employee-handbook#3-8-secondary-employment",
+            "all-employee-handbook#27-2-appendix-b-forms-and-where-to-find-them",
+            "all-code-of-conduct#gifts-and-hospitality"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 13,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-it-security-handbook#passwords-and-access",
+            "all-employee-handbook#11-2-passwords-and-multi-factor-authentication"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 14,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-office-holiday-list#company-holidays",
+            "all-employee-handbook#16-6-religious-and-cultural-observance",
+            "all-employee-handbook#21-7-travel-insurance",
+            "all-employee-handbook#7-2-learning-days",
+            "all-employee-handbook#20-3-the-referral-programme"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 15,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#5-3-working-from-another-location",
+            "all-employee-handbook#21-4-visas-and-immigration",
+            "all-employee-handbook#27-2-appendix-b-forms-and-where-to-find-them",
+            "all-employee-handbook#24-6-managing-absence-and-wellbeing",
+            "all-employee-handbook#1-1-a-message-to-new-colleagues"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 16,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#5-4-home-office-support",
+            "all-employee-handbook#26-1-working-arrangements",
+            "all-employee-handbook#25-1-common-terms",
+            "all-employee-handbook#5-6-data-security-at-home",
+            "all-employee-handbook#14-1-what-the-company-owns"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 17,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#6-6-performance-improvement-plans",
+            "all-employee-handbook#6-4-rating-scale",
+            "all-employee-handbook#26-4-people-processes",
+            "all-employee-handbook#24-8-handling-underperformance",
+            "all-employee-handbook#6-3-the-review-cycle"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 18,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#7-4-tuition-support-for-degrees",
+            "all-employee-handbook#18-4-final-pay-and-settlement",
+            "all-employee-handbook#16-3-pay-equity",
+            "all-employee-handbook#21-3-repayment",
+            "all-employee-handbook#24-10-managing-pay-and-promotion-conversations"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 19,
+          "part": "B",
+          "rank": 2,
+          "hit1": false,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#26-2-pay-benefits-and-learning",
+            "all-employee-handbook#8-3-retirement-savings",
+            "all-employee-handbook#8-8-financial-wellbeing",
+            "all-employee-handbook#18-6-benefits-after-leaving",
+            "all-employee-handbook#27-2-appendix-b-forms-and-where-to-find-them"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 20,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#8-5-employee-assistance-programme",
+            "all-employee-handbook#26-2-pay-benefits-and-learning",
+            "all-employee-handbook#27-3-appendix-c-revision-history",
+            "all-employee-handbook#24-9-hiring-decisions",
+            "all-employee-handbook#16-7-inclusive-meetings-and-events"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 21,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#9-2-laptop-refresh",
+            "all-it-security-handbook#devices",
+            "all-employee-handbook#17-3-informal-resolution",
+            "all-employee-handbook#24-11-leading-during-incidents-and-change",
+            "all-employee-handbook#27-3-appendix-c-revision-history"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 22,
+          "part": "B",
+          "rank": 2,
+          "hit1": false,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#22-2-pune-office",
+            "all-employee-handbook#10-3-assembly-points",
+            "all-employee-handbook#8-6-cafeteria-and-refreshments",
+            "all-employee-handbook#10-2-emergency-contacts-and-procedures",
+            "all-employee-handbook#22-6-parking-and-commuting"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 23,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#11-5-data-classification",
+            "all-employee-handbook#11-6-personal-data-and-privacy",
+            "all-employee-handbook#13-3-customer-data",
+            "all-employee-handbook#14-1-what-the-company-owns",
+            "all-employee-handbook#11-1-why-it-matters"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 24,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#19-4-on-call-allowance",
+            "all-employee-handbook#8-4-wellness-allowance",
+            "all-employee-handbook#19-9-looking-after-on-call-staff",
+            "all-employee-handbook#19-5-rest-after-a-night-call-out",
+            "all-employee-handbook#19-1-why-we-have-on-call"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 25,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#20-3-the-referral-programme",
+            "all-employee-handbook#7-2-learning-days",
+            "all-employee-handbook#23-3-annual-offsite",
+            "all-office-holiday-list#company-holidays",
+            "all-employee-handbook#23-5-volunteering"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 26,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#21-2-relocation-package",
+            "all-employee-handbook#21-3-repayment",
+            "all-employee-handbook#21-1-relocation-overview",
+            "all-employee-handbook#21-4-visas-and-immigration",
+            "all-employee-handbook#1-1-a-message-to-new-colleagues"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 27,
+          "part": "B",
+          "rank": 2,
+          "hit1": false,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#8-6-cafeteria-and-refreshments",
+            "all-employee-handbook#22-3-singapore-office",
+            "all-employee-handbook#22-2-pune-office",
+            "all-employee-handbook#22-8-quiet-and-focus-spaces",
+            "all-employee-handbook#10-3-assembly-points"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 28,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#23-5-volunteering",
+            "all-employee-handbook#7-2-learning-days",
+            "all-employee-handbook#26-1-working-arrangements",
+            "all-employee-handbook#23-3-annual-offsite",
+            "all-employee-handbook#20-3-the-referral-programme"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 29,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#24-2-manager-essentials-training",
+            "all-employee-handbook#4-2-your-first-week",
+            "all-employee-handbook#4-5-mandatory-training-schedule",
+            "all-employee-handbook#3-3-attendance-and-absence",
+            "all-employee-handbook#18-2-handover"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 30,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#18-8-redundancy-and-restructuring",
+            "all-employee-handbook#1-1-a-message-to-new-colleagues",
+            "all-employee-handbook#15-3-respect-online",
+            "all-employee-handbook#2-2-relationship-to-other-policies",
+            "all-employee-handbook#14-1-what-the-company-owns"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 31,
+          "part": "C",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-incident-runbook#post-incident-review",
+            "all-employee-handbook#19-8-after-the-incident",
+            "all-incident-runbook#response-times",
+            "all-employee-handbook#17-4-formal-grievances",
+            "all-employee-handbook#5-7-coming-back-to-the-office"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 32,
+          "part": "C",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#3-6-notice-periods",
+            "all-employee-handbook#3-5-probation",
+            "all-employee-handbook#27-4-appendix-d-quick-reference-of-key-numbers",
+            "all-employee-handbook#18-1-resigning",
+            "all-employee-handbook#26-4-people-processes"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 33,
+          "part": "C",
+          "rank": 2,
+          "hit1": false,
+          "hit5": true,
+          "all_groups@5": false,
+          "top": [
+            "all-employee-handbook#26-3-security-and-safety",
+            "all-employee-handbook#11-3-lost-or-stolen-devices",
+            "all-employee-handbook#9-3-looking-after-equipment",
+            "all-it-security-handbook#phishing",
+            "all-employee-handbook#22-5-building-access-and-badges"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 34,
+          "part": "C",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#3-5-probation",
+            "all-employee-handbook#10-6-reporting-accidents-and-near-misses",
+            "all-employee-handbook#26-4-people-processes",
+            "all-employee-handbook#22-4-visitors",
+            "all-employee-handbook#3-6-notice-periods"
+          ],
+          "top_score": 0.016
+        },
+        {
+          "id": 35,
+          "part": "C",
+          "rank": 2,
+          "hit1": false,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-incident-runbook#post-incident-review",
+            "all-incident-runbook#escalation",
+            "all-incident-runbook#incident-commander",
+            "all-incident-runbook#severity-levels",
+            "all-employee-handbook#19-8-after-the-incident"
+          ],
+          "top_score": 0.016
+        }
+      ]
+    },
+    "hybrid (RRF)": {
+      "hit@1": 0.9142857142857143,
+      "hit@5": 1.0,
+      "all_groups@5": 0.9714285714285714,
+      "mrr": 0.9476190476190476,
+      "latency_ms_median": 10.961858999962715,
+      "latency_ms_p90": 13.221082000200113,
+      "rows": [
+        {
+          "id": 1,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "hr-leave-policy#annual-leave",
+            "hr-leave-policy#sick-leave",
+            "all-employee-handbook#7-2-learning-days",
+            "hr-leave-policy#requesting-leave",
+            "all-employee-handbook#23-3-annual-offsite"
+          ],
+          "top_score": 0.033
+        },
+        {
+          "id": 2,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "hr-leave-policy#annual-leave",
+            "all-employee-handbook#7-2-learning-days",
+            "all-employee-handbook#18-2-handover",
+            "hr-leave-policy#requesting-leave",
+            "hr-leave-policy#sick-leave"
+          ],
+          "top_score": 0.033
+        },
+        {
+          "id": 3,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "hr-salary-bands#band-structure",
+            "hr-salary-bands#annual-bonus",
+            "hr-salary-bands#confidentiality",
+            "hr-salary-bands#salary-reviews",
+            "all-employee-handbook#26-2-pay-benefits-and-learning"
+          ],
+          "top_score": 0.033
+        },
+        {
+          "id": 4,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "hr-disciplinary-process#investigation",
+            "hr-disciplinary-process#appeals",
+            "hr-leave-policy#requesting-leave",
+            "all-employee-handbook#11-6-personal-data-and-privacy",
+            "all-employee-handbook#4-2-your-first-week"
+          ],
+          "top_score": 0.033
+        },
+        {
+          "id": 5,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#11-3-lost-or-stolen-devices",
+            "all-employee-handbook#26-3-security-and-safety",
+            "all-it-security-handbook#devices",
+            "all-employee-handbook#9-3-looking-after-equipment",
+            "all-employee-handbook#9-2-laptop-refresh"
+          ],
+          "top_score": 0.032
+        },
+        {
+          "id": 6,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "finance-expense-policy#meal-allowance",
+            "all-employee-handbook#21-2-relocation-package",
+            "all-employee-handbook#8-6-cafeteria-and-refreshments",
+            "all-employee-handbook#8-4-wellness-allowance",
+            "all-employee-handbook#21-6-expenses-while-travelling"
+          ],
+          "top_score": 0.033
+        },
+        {
+          "id": 7,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "finance-budget-approval#approval-limits",
+            "finance-budget-approval#vendor-quotes",
+            "finance-budget-approval#overspend",
+            "finance-budget-approval#annual-budget-cycle",
+            "finance-expense-policy#receipts-and-claims"
+          ],
+          "top_score": 0.033
+        },
+        {
+          "id": 8,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "finance-audit-checklist#record-retention",
+            "all-employee-handbook#11-6-personal-data-and-privacy",
+            "all-employee-handbook#17-6-conflicts-of-interest",
+            "finance-expense-policy#receipts-and-claims",
+            "all-employee-handbook#8-8-financial-wellbeing"
+          ],
+          "top_score": 0.033
+        },
+        {
+          "id": 9,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "finance-expense-policy#air-travel",
+            "all-employee-handbook#21-5-business-travel-basics",
+            "all-employee-handbook#21-6-expenses-while-travelling",
+            "all-employee-handbook#21-9-personal-travel-combined-with-business",
+            "all-employee-handbook#21-7-travel-insurance"
+          ],
+          "top_score": 0.033
+        },
+        {
+          "id": 10,
+          "part": "A",
+          "rank": 3,
+          "hit1": false,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-incident-runbook#escalation",
+            "all-incident-runbook#post-incident-review",
+            "all-incident-runbook#response-times",
+            "all-employee-handbook#19-8-after-the-incident",
+            "all-employee-handbook#19-3-response-commitments"
+          ],
+          "top_score": 0.032
+        },
+        {
+          "id": 11,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-office-holiday-list#office-hours",
+            "all-office-holiday-list#year-end-shutdown",
+            "all-employee-handbook#3-2-standard-working-hours",
+            "all-employee-handbook#26-1-working-arrangements",
+            "all-employee-handbook#22-2-pune-office"
+          ],
+          "top_score": 0.033
+        },
+        {
+          "id": 12,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-code-of-conduct#conflicts-of-interest",
+            "all-employee-handbook#17-6-conflicts-of-interest",
+            "all-employee-handbook#3-8-secondary-employment",
+            "all-employee-handbook#14-7-non-disclosure-agreements",
+            "all-employee-handbook#27-2-appendix-b-forms-and-where-to-find-them"
+          ],
+          "top_score": 0.033
+        },
+        {
+          "id": 13,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-it-security-handbook#passwords-and-access",
+            "all-employee-handbook#11-2-passwords-and-multi-factor-authentication",
+            "all-employee-handbook#26-3-security-and-safety",
+            "all-it-security-handbook#devices",
+            "all-employee-handbook#18-5-access-and-equipment"
+          ],
+          "top_score": 0.033
+        },
+        {
+          "id": 14,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-office-holiday-list#company-holidays",
+            "all-employee-handbook#7-2-learning-days",
+            "all-employee-handbook#23-3-annual-offsite",
+            "all-employee-handbook#16-6-religious-and-cultural-observance",
+            "all-employee-handbook#23-5-volunteering"
+          ],
+          "top_score": 0.033
+        },
+        {
+          "id": 15,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#5-3-working-from-another-location",
+            "all-employee-handbook#21-4-visas-and-immigration",
+            "all-employee-handbook#26-1-working-arrangements",
+            "all-employee-handbook#21-2-relocation-package",
+            "all-employee-handbook#27-4-appendix-d-quick-reference-of-key-numbers"
+          ],
+          "top_score": 0.033
+        },
+        {
+          "id": 16,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#5-4-home-office-support",
+            "all-employee-handbook#26-1-working-arrangements",
+            "all-employee-handbook#22-3-singapore-office",
+            "all-office-holiday-list#office-hours",
+            "all-employee-handbook#5-1-our-hybrid-model"
+          ],
+          "top_score": 0.033
+        },
+        {
+          "id": 17,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#6-6-performance-improvement-plans",
+            "all-employee-handbook#24-8-handling-underperformance",
+            "all-employee-handbook#26-4-people-processes",
+            "all-employee-handbook#6-3-the-review-cycle",
+            "all-employee-handbook#20-5-offers-and-references"
+          ],
+          "top_score": 0.033
+        },
+        {
+          "id": 18,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#7-4-tuition-support-for-degrees",
+            "all-employee-handbook#18-4-final-pay-and-settlement",
+            "all-employee-handbook#21-3-repayment",
+            "all-employee-handbook#26-2-pay-benefits-and-learning",
+            "all-employee-handbook#16-3-pay-equity"
+          ],
+          "top_score": 0.033
+        },
+        {
+          "id": 19,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#8-3-retirement-savings",
+            "all-employee-handbook#26-2-pay-benefits-and-learning",
+            "all-employee-handbook#18-6-benefits-after-leaving",
+            "all-employee-handbook#8-8-financial-wellbeing",
+            "all-employee-handbook#25-1-common-terms"
+          ],
+          "top_score": 0.033
+        },
+        {
+          "id": 20,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#8-5-employee-assistance-programme",
+            "all-employee-handbook#26-2-pay-benefits-and-learning",
+            "all-employee-handbook#27-3-appendix-c-revision-history",
+            "all-employee-handbook#20-7-interns-and-graduates",
+            "all-employee-handbook#20-6-internal-transfers"
+          ],
+          "top_score": 0.033
+        },
+        {
+          "id": 21,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#9-2-laptop-refresh",
+            "all-it-security-handbook#devices",
+            "all-employee-handbook#9-3-looking-after-equipment",
+            "all-employee-handbook#9-1-what-you-receive",
+            "all-employee-handbook#17-3-informal-resolution"
+          ],
+          "top_score": 0.033
+        },
+        {
+          "id": 22,
+          "part": "B",
+          "rank": 2,
+          "hit1": false,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#22-2-pune-office",
+            "all-employee-handbook#10-3-assembly-points",
+            "all-employee-handbook#8-6-cafeteria-and-refreshments",
+            "all-employee-handbook#1-2-who-we-are",
+            "all-employee-handbook#22-6-parking-and-commuting"
+          ],
+          "top_score": 0.033
+        },
+        {
+          "id": 23,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#11-5-data-classification",
+            "all-employee-handbook#16-3-pay-equity",
+            "all-employee-handbook#11-1-why-it-matters",
+            "all-employee-handbook#24-10-managing-pay-and-promotion-conversations",
+            "all-employee-handbook#11-8-using-ai-tools-safely"
+          ],
+          "top_score": 0.033
+        },
+        {
+          "id": 24,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#19-4-on-call-allowance",
+            "all-employee-handbook#19-9-looking-after-on-call-staff",
+            "all-employee-handbook#8-4-wellness-allowance",
+            "all-employee-handbook#19-1-why-we-have-on-call",
+            "all-employee-handbook#19-6-being-ready-for-a-shift"
+          ],
+          "top_score": 0.033
+        },
+        {
+          "id": 25,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#20-3-the-referral-programme",
+            "all-employee-handbook#26-2-pay-benefits-and-learning",
+            "all-employee-handbook#23-3-annual-offsite",
+            "all-employee-handbook#3-4-overtime-and-compensatory-time",
+            "all-employee-handbook#7-4-tuition-support-for-degrees"
+          ],
+          "top_score": 0.033
+        },
+        {
+          "id": 26,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#21-2-relocation-package",
+            "all-employee-handbook#21-3-repayment",
+            "all-employee-handbook#21-4-visas-and-immigration",
+            "all-employee-handbook#21-1-relocation-overview",
+            "all-employee-handbook#18-4-final-pay-and-settlement"
+          ],
+          "top_score": 0.033
+        },
+        {
+          "id": 27,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#22-3-singapore-office",
+            "all-employee-handbook#8-6-cafeteria-and-refreshments",
+            "all-employee-handbook#22-2-pune-office",
+            "all-employee-handbook#22-8-quiet-and-focus-spaces",
+            "all-employee-handbook#10-3-assembly-points"
+          ],
+          "top_score": 0.033
+        },
+        {
+          "id": 28,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#23-5-volunteering",
+            "all-employee-handbook#7-2-learning-days",
+            "all-office-holiday-list#company-holidays",
+            "all-employee-handbook#26-1-working-arrangements",
+            "all-employee-handbook#26-2-pay-benefits-and-learning"
+          ],
+          "top_score": 0.033
+        },
+        {
+          "id": 29,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#24-2-manager-essentials-training",
+            "all-employee-handbook#4-5-mandatory-training-schedule",
+            "all-employee-handbook#4-2-your-first-week",
+            "all-employee-handbook#18-2-handover",
+            "all-employee-handbook#3-5-probation"
+          ],
+          "top_score": 0.033
+        },
+        {
+          "id": 30,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#18-8-redundancy-and-restructuring",
+            "all-employee-handbook#3-6-notice-periods",
+            "all-employee-handbook#1-1-a-message-to-new-colleagues",
+            "all-employee-handbook#2-2-relationship-to-other-policies",
+            "all-employee-handbook#21-3-repayment"
+          ],
+          "top_score": 0.033
+        },
+        {
+          "id": 31,
+          "part": "C",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-incident-runbook#post-incident-review",
+            "all-employee-handbook#19-8-after-the-incident",
+            "all-employee-handbook#17-4-formal-grievances",
+            "all-incident-runbook#response-times",
+            "all-employee-handbook#26-4-people-processes"
+          ],
+          "top_score": 0.033
+        },
+        {
+          "id": 32,
+          "part": "C",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#3-6-notice-periods",
+            "all-employee-handbook#3-7-changes-to-your-role",
+            "all-employee-handbook#27-4-appendix-d-quick-reference-of-key-numbers",
+            "all-employee-handbook#3-5-probation",
+            "all-employee-handbook#26-4-people-processes"
+          ],
+          "top_score": 0.032
+        },
+        {
+          "id": 33,
+          "part": "C",
+          "rank": 3,
+          "hit1": false,
+          "hit5": true,
+          "all_groups@5": false,
+          "top": [
+            "all-employee-handbook#9-3-looking-after-equipment",
+            "all-employee-handbook#26-3-security-and-safety",
+            "all-employee-handbook#11-3-lost-or-stolen-devices",
+            "all-it-security-handbook#devices",
+            "all-employee-handbook#22-9-facilities-requests"
+          ],
+          "top_score": 0.032
+        },
+        {
+          "id": 34,
+          "part": "C",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#3-5-probation",
+            "all-employee-handbook#26-4-people-processes",
+            "all-employee-handbook#20-6-internal-transfers",
+            "all-employee-handbook#27-4-appendix-d-quick-reference-of-key-numbers",
+            "all-employee-handbook#24-2-manager-essentials-training"
+          ],
+          "top_score": 0.033
+        },
+        {
+          "id": 35,
+          "part": "C",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-incident-runbook#escalation",
+            "all-incident-runbook#post-incident-review",
+            "all-employee-handbook#19-8-after-the-incident",
+            "all-employee-handbook#13-6-escalating-service-incidents",
+            "all-incident-runbook#response-times"
+          ],
+          "top_score": 0.033
+        }
+      ]
+    },
+    "hybrid + MiniLM-L12 rerank": {
+      "hit@1": 0.9142857142857143,
+      "hit@5": 1.0,
+      "all_groups@5": 1.0,
+      "mrr": 0.9523809523809524,
+      "latency_ms_median": 513.9797420001742,
+      "latency_ms_p90": 755.7520410000507,
+      "rows": [
+        {
+          "id": 1,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "hr-leave-policy#annual-leave",
+            "hr-leave-policy#sick-leave",
+            "all-employee-handbook#7-2-learning-days",
+            "all-employee-handbook#23-5-volunteering",
+            "all-employee-handbook#26-2-pay-benefits-and-learning"
+          ],
+          "top_score": 9.68
+        },
+        {
+          "id": 2,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "hr-leave-policy#annual-leave",
+            "all-employee-handbook#7-2-learning-days",
+            "all-employee-handbook#18-4-final-pay-and-settlement",
+            "hr-leave-policy#sick-leave",
+            "all-employee-handbook#18-2-handover"
+          ],
+          "top_score": 7.846
+        },
+        {
+          "id": 3,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "hr-salary-bands#band-structure",
+            "hr-salary-bands#annual-bonus",
+            "hr-salary-bands#salary-reviews",
+            "hr-salary-bands#confidentiality",
+            "all-office-holiday-list#notes-for-facilities-team"
+          ],
+          "top_score": 6.134
+        },
+        {
+          "id": 4,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "hr-disciplinary-process#investigation",
+            "all-employee-handbook#19-8-after-the-incident",
+            "hr-disciplinary-process#appeals",
+            "hr-leave-policy#requesting-leave",
+            "all-employee-handbook#17-4-formal-grievances"
+          ],
+          "top_score": 8.998
+        },
+        {
+          "id": 5,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-it-security-handbook#devices",
+            "all-employee-handbook#26-3-security-and-safety",
+            "all-employee-handbook#11-3-lost-or-stolen-devices",
+            "all-employee-handbook#9-3-looking-after-equipment",
+            "all-employee-handbook#9-2-laptop-refresh"
+          ],
+          "top_score": 8.076
+        },
+        {
+          "id": 6,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "finance-expense-policy#meal-allowance",
+            "all-employee-handbook#21-2-relocation-package",
+            "finance-expense-policy#accommodation",
+            "all-employee-handbook#21-9-personal-travel-combined-with-business",
+            "all-employee-handbook#19-4-on-call-allowance"
+          ],
+          "top_score": 9.407
+        },
+        {
+          "id": 7,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "finance-budget-approval#vendor-quotes",
+            "finance-budget-approval#approval-limits",
+            "finance-budget-approval#overspend",
+            "all-code-of-conduct#gifts-and-hospitality",
+            "all-employee-handbook#5-4-home-office-support"
+          ],
+          "top_score": 4.721
+        },
+        {
+          "id": 8,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "finance-audit-checklist#record-retention",
+            "finance-expense-policy#receipts-and-claims",
+            "finance-audit-checklist#month-end-close",
+            "all-employee-handbook#11-6-personal-data-and-privacy",
+            "all-employee-handbook#18-5-access-and-equipment"
+          ],
+          "top_score": 9.889
+        },
+        {
+          "id": 9,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "finance-expense-policy#air-travel",
+            "all-employee-handbook#21-8-time-zones-and-recovery",
+            "all-employee-handbook#21-6-expenses-while-travelling",
+            "all-employee-handbook#21-5-business-travel-basics",
+            "all-employee-handbook#21-7-travel-insurance"
+          ],
+          "top_score": 3.973
+        },
+        {
+          "id": 10,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-incident-runbook#response-times",
+            "all-incident-runbook#escalation",
+            "all-employee-handbook#13-6-escalating-service-incidents",
+            "all-employee-handbook#19-8-after-the-incident",
+            "all-incident-runbook#post-incident-review"
+          ],
+          "top_score": 8.382
+        },
+        {
+          "id": 11,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-office-holiday-list#office-hours",
+            "all-employee-handbook#3-2-standard-working-hours",
+            "all-employee-handbook#26-1-working-arrangements",
+            "all-employee-handbook#27-4-appendix-d-quick-reference-of-key-numbers",
+            "all-office-holiday-list#year-end-shutdown"
+          ],
+          "top_score": 8.448
+        },
+        {
+          "id": 12,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-code-of-conduct#conflicts-of-interest",
+            "all-employee-handbook#17-6-conflicts-of-interest",
+            "all-employee-handbook#3-8-secondary-employment",
+            "all-employee-handbook#27-2-appendix-b-forms-and-where-to-find-them",
+            "all-employee-handbook#17-4-formal-grievances"
+          ],
+          "top_score": 8.673
+        },
+        {
+          "id": 13,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-it-security-handbook#passwords-and-access",
+            "all-employee-handbook#11-2-passwords-and-multi-factor-authentication",
+            "all-employee-handbook#26-3-security-and-safety",
+            "all-it-security-handbook#devices",
+            "all-employee-handbook#18-5-access-and-equipment"
+          ],
+          "top_score": 6.233
+        },
+        {
+          "id": 14,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-office-holiday-list#company-holidays",
+            "all-employee-handbook#18-4-final-pay-and-settlement",
+            "all-employee-handbook#23-5-volunteering",
+            "all-employee-handbook#7-2-learning-days",
+            "all-employee-handbook#16-6-religious-and-cultural-observance"
+          ],
+          "top_score": 9.877
+        },
+        {
+          "id": 15,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#5-3-working-from-another-location",
+            "all-employee-handbook#26-1-working-arrangements",
+            "all-employee-handbook#21-4-visas-and-immigration",
+            "all-employee-handbook#4-1-before-day-one",
+            "all-employee-handbook#27-4-appendix-d-quick-reference-of-key-numbers"
+          ],
+          "top_score": 5.912
+        },
+        {
+          "id": 16,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#5-4-home-office-support",
+            "all-employee-handbook#26-1-working-arrangements",
+            "all-employee-handbook#25-1-common-terms",
+            "all-employee-handbook#22-3-singapore-office",
+            "all-employee-handbook#21-2-relocation-package"
+          ],
+          "top_score": 7.236
+        },
+        {
+          "id": 17,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#6-6-performance-improvement-plans",
+            "all-employee-handbook#24-8-handling-underperformance",
+            "all-employee-handbook#26-4-people-processes",
+            "all-employee-handbook#20-5-offers-and-references",
+            "all-employee-handbook#18-2-handover"
+          ],
+          "top_score": 7.941
+        },
+        {
+          "id": 18,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#7-4-tuition-support-for-degrees",
+            "all-employee-handbook#18-4-final-pay-and-settlement",
+            "all-employee-handbook#21-3-repayment",
+            "all-employee-handbook#26-2-pay-benefits-and-learning",
+            "all-employee-handbook#7-1-annual-learning-budget"
+          ],
+          "top_score": 6.052
+        },
+        {
+          "id": 19,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#8-3-retirement-savings",
+            "all-employee-handbook#26-2-pay-benefits-and-learning",
+            "all-employee-handbook#25-1-common-terms",
+            "all-employee-handbook#8-8-financial-wellbeing",
+            "all-employee-handbook#18-6-benefits-after-leaving"
+          ],
+          "top_score": 2.252
+        },
+        {
+          "id": 20,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#8-5-employee-assistance-programme",
+            "all-employee-handbook#26-2-pay-benefits-and-learning",
+            "all-employee-handbook#27-3-appendix-c-revision-history",
+            "all-employee-handbook#8-8-financial-wellbeing",
+            "all-employee-handbook#7-3-internal-training"
+          ],
+          "top_score": 8.09
+        },
+        {
+          "id": 21,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#9-2-laptop-refresh",
+            "all-employee-handbook#9-3-looking-after-equipment",
+            "all-it-security-handbook#devices",
+            "all-employee-handbook#9-1-what-you-receive",
+            "all-employee-handbook#11-3-lost-or-stolen-devices"
+          ],
+          "top_score": 8.709
+        },
+        {
+          "id": 22,
+          "part": "B",
+          "rank": 2,
+          "hit1": false,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#22-2-pune-office",
+            "all-employee-handbook#10-3-assembly-points",
+            "all-employee-handbook#8-6-cafeteria-and-refreshments",
+            "all-employee-handbook#22-6-parking-and-commuting",
+            "all-employee-handbook#1-2-who-we-are"
+          ],
+          "top_score": 8.578
+        },
+        {
+          "id": 23,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#11-5-data-classification",
+            "all-employee-handbook#16-3-pay-equity",
+            "all-employee-handbook#24-10-managing-pay-and-promotion-conversations",
+            "all-employee-handbook#11-6-personal-data-and-privacy",
+            "all-employee-handbook#14-1-what-the-company-owns"
+          ],
+          "top_score": 3.294
+        },
+        {
+          "id": 24,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#19-4-on-call-allowance",
+            "all-employee-handbook#19-5-rest-after-a-night-call-out",
+            "all-employee-handbook#19-6-being-ready-for-a-shift",
+            "all-employee-handbook#19-1-why-we-have-on-call",
+            "all-employee-handbook#19-9-looking-after-on-call-staff"
+          ],
+          "top_score": 7.637
+        },
+        {
+          "id": 25,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#20-3-the-referral-programme",
+            "all-employee-handbook#18-4-final-pay-and-settlement",
+            "all-employee-handbook#26-2-pay-benefits-and-learning",
+            "all-employee-handbook#21-2-relocation-package",
+            "all-employee-handbook#8-4-wellness-allowance"
+          ],
+          "top_score": 7.358
+        },
+        {
+          "id": 26,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#21-3-repayment",
+            "all-employee-handbook#21-2-relocation-package",
+            "all-employee-handbook#21-4-visas-and-immigration",
+            "all-employee-handbook#18-4-final-pay-and-settlement",
+            "all-employee-handbook#21-6-expenses-while-travelling"
+          ],
+          "top_score": 3.639
+        },
+        {
+          "id": 27,
+          "part": "B",
+          "rank": 2,
+          "hit1": false,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#8-6-cafeteria-and-refreshments",
+            "all-employee-handbook#22-3-singapore-office",
+            "all-employee-handbook#22-2-pune-office",
+            "all-employee-handbook#22-1-bengaluru-headquarters",
+            "all-employee-handbook#10-3-assembly-points"
+          ],
+          "top_score": 7.871
+        },
+        {
+          "id": 28,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#23-5-volunteering",
+            "all-employee-handbook#26-2-pay-benefits-and-learning",
+            "all-employee-handbook#7-2-learning-days",
+            "all-employee-handbook#18-4-final-pay-and-settlement",
+            "all-employee-handbook#4-3-the-onboarding-buddy"
+          ],
+          "top_score": 6.813
+        },
+        {
+          "id": 29,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#24-2-manager-essentials-training",
+            "all-employee-handbook#4-5-mandatory-training-schedule",
+            "all-employee-handbook#4-2-your-first-week",
+            "all-employee-handbook#20-6-internal-transfers",
+            "all-employee-handbook#4-4-the-30-60-90-plan"
+          ],
+          "top_score": 9.555
+        },
+        {
+          "id": 30,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#18-8-redundancy-and-restructuring",
+            "all-employee-handbook#3-6-notice-periods",
+            "all-employee-handbook#18-7-references-and-alumni",
+            "all-employee-handbook#18-4-final-pay-and-settlement",
+            "all-employee-handbook#20-6-internal-transfers"
+          ],
+          "top_score": 3.274
+        },
+        {
+          "id": 31,
+          "part": "C",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-incident-runbook#post-incident-review",
+            "all-employee-handbook#19-8-after-the-incident",
+            "all-employee-handbook#24-11-leading-during-incidents-and-change",
+            "all-employee-handbook#17-4-formal-grievances",
+            "all-employee-handbook#10-6-reporting-accidents-and-near-misses"
+          ],
+          "top_score": 10.155
+        },
+        {
+          "id": 32,
+          "part": "C",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#3-6-notice-periods",
+            "all-employee-handbook#27-4-appendix-d-quick-reference-of-key-numbers",
+            "all-employee-handbook#3-5-probation",
+            "all-employee-handbook#26-4-people-processes",
+            "all-employee-handbook#24-5-approvals-and-response-times"
+          ],
+          "top_score": 7.332
+        },
+        {
+          "id": 33,
+          "part": "C",
+          "rank": 3,
+          "hit1": false,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#26-3-security-and-safety",
+            "all-employee-handbook#9-3-looking-after-equipment",
+            "all-employee-handbook#11-3-lost-or-stolen-devices",
+            "all-it-security-handbook#devices",
+            "all-employee-handbook#10-6-reporting-accidents-and-near-misses"
+          ],
+          "top_score": 6.48
+        },
+        {
+          "id": 34,
+          "part": "C",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#3-5-probation",
+            "all-employee-handbook#26-4-people-processes",
+            "all-employee-handbook#20-6-internal-transfers",
+            "all-employee-handbook#3-6-notice-periods",
+            "all-employee-handbook#27-4-appendix-d-quick-reference-of-key-numbers"
+          ],
+          "top_score": 9.202
+        },
+        {
+          "id": 35,
+          "part": "C",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-incident-runbook#escalation",
+            "all-employee-handbook#13-6-escalating-service-incidents",
+            "all-incident-runbook#response-times",
+            "all-employee-handbook#19-3-response-commitments",
+            "all-incident-runbook#severity-levels"
+          ],
+          "top_score": 7.423
+        }
+      ]
+    },
+    "hybrid + bge-reranker-base": {
+      "hit@1": 0.8285714285714286,
+      "hit@5": 1.0,
+      "all_groups@5": 1.0,
+      "mrr": 0.9095238095238095,
+      "latency_ms_median": 1642.328783999801,
+      "latency_ms_p90": 2405.028907000087,
+      "rows": [
+        {
+          "id": 1,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "hr-leave-policy#annual-leave",
+            "hr-leave-policy#sick-leave",
+            "all-employee-handbook#23-5-volunteering",
+            "all-employee-handbook#26-2-pay-benefits-and-learning",
+            "all-employee-handbook#7-2-learning-days"
+          ],
+          "top_score": 6.596
+        },
+        {
+          "id": 2,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "hr-leave-policy#annual-leave",
+            "all-employee-handbook#18-4-final-pay-and-settlement",
+            "all-employee-handbook#7-2-learning-days",
+            "all-employee-handbook#7-1-annual-learning-budget",
+            "hr-leave-policy#sick-leave"
+          ],
+          "top_score": 6.384
+        },
+        {
+          "id": 3,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "hr-salary-bands#band-structure",
+            "hr-salary-bands#annual-bonus",
+            "hr-salary-bands#salary-reviews",
+            "hr-salary-bands#confidentiality",
+            "all-employee-handbook#18-4-final-pay-and-settlement"
+          ],
+          "top_score": 1.715
+        },
+        {
+          "id": 4,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "hr-disciplinary-process#investigation",
+            "all-employee-handbook#17-4-formal-grievances",
+            "all-employee-handbook#19-8-after-the-incident",
+            "all-incident-runbook#post-incident-review",
+            "all-employee-handbook#11-6-personal-data-and-privacy"
+          ],
+          "top_score": 6.279
+        },
+        {
+          "id": 5,
+          "part": "A",
+          "rank": 2,
+          "hit1": false,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#26-3-security-and-safety",
+            "all-it-security-handbook#devices",
+            "all-employee-handbook#11-3-lost-or-stolen-devices",
+            "all-employee-handbook#9-3-looking-after-equipment",
+            "all-employee-handbook#10-6-reporting-accidents-and-near-misses"
+          ],
+          "top_score": 4.692
+        },
+        {
+          "id": 6,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "finance-expense-policy#meal-allowance",
+            "all-employee-handbook#21-2-relocation-package",
+            "finance-expense-policy#accommodation",
+            "all-employee-handbook#21-9-personal-travel-combined-with-business",
+            "all-employee-handbook#19-4-on-call-allowance"
+          ],
+          "top_score": 7.5
+        },
+        {
+          "id": 7,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "finance-budget-approval#vendor-quotes",
+            "finance-budget-approval#approval-limits",
+            "finance-expense-policy#receipts-and-claims",
+            "finance-budget-approval#overspend",
+            "all-code-of-conduct#gifts-and-hospitality"
+          ],
+          "top_score": 0.632
+        },
+        {
+          "id": 8,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "finance-audit-checklist#record-retention",
+            "finance-expense-policy#receipts-and-claims",
+            "all-employee-handbook#11-6-personal-data-and-privacy",
+            "finance-audit-checklist#month-end-close",
+            "all-employee-handbook#17-6-conflicts-of-interest"
+          ],
+          "top_score": 7.164
+        },
+        {
+          "id": 9,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "finance-expense-policy#air-travel",
+            "all-employee-handbook#21-6-expenses-while-travelling",
+            "all-employee-handbook#21-8-time-zones-and-recovery",
+            "all-employee-handbook#21-5-business-travel-basics",
+            "all-employee-handbook#21-7-travel-insurance"
+          ],
+          "top_score": 2.619
+        },
+        {
+          "id": 10,
+          "part": "A",
+          "rank": 2,
+          "hit1": false,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#13-6-escalating-service-incidents",
+            "all-incident-runbook#response-times",
+            "all-incident-runbook#escalation",
+            "all-employee-handbook#19-8-after-the-incident",
+            "all-employee-handbook#19-3-response-commitments"
+          ],
+          "top_score": 6.452
+        },
+        {
+          "id": 11,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-office-holiday-list#office-hours",
+            "all-employee-handbook#26-1-working-arrangements",
+            "all-employee-handbook#3-2-standard-working-hours",
+            "all-employee-handbook#27-4-appendix-d-quick-reference-of-key-numbers",
+            "all-office-holiday-list#year-end-shutdown"
+          ],
+          "top_score": 6.212
+        },
+        {
+          "id": 12,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-code-of-conduct#conflicts-of-interest",
+            "all-employee-handbook#17-6-conflicts-of-interest",
+            "all-employee-handbook#3-8-secondary-employment",
+            "all-employee-handbook#13-5-gifts-and-hospitality-from-customers",
+            "all-code-of-conduct#gifts-and-hospitality"
+          ],
+          "top_score": 6.768
+        },
+        {
+          "id": 13,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-it-security-handbook#passwords-and-access",
+            "all-employee-handbook#26-3-security-and-safety",
+            "all-employee-handbook#11-2-passwords-and-multi-factor-authentication",
+            "all-it-security-handbook#devices",
+            "all-employee-handbook#11-9-access-reviews"
+          ],
+          "top_score": 5.555
+        },
+        {
+          "id": 14,
+          "part": "A",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-office-holiday-list#company-holidays",
+            "all-employee-handbook#23-5-volunteering",
+            "all-employee-handbook#16-6-religious-and-cultural-observance",
+            "all-employee-handbook#26-2-pay-benefits-and-learning",
+            "all-employee-handbook#7-2-learning-days"
+          ],
+          "top_score": 9.429
+        },
+        {
+          "id": 15,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#5-3-working-from-another-location",
+            "all-employee-handbook#26-1-working-arrangements",
+            "all-employee-handbook#27-4-appendix-d-quick-reference-of-key-numbers",
+            "all-employee-handbook#26-2-pay-benefits-and-learning",
+            "all-employee-handbook#21-4-visas-and-immigration"
+          ],
+          "top_score": 5.121
+        },
+        {
+          "id": 16,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#5-4-home-office-support",
+            "all-employee-handbook#26-1-working-arrangements",
+            "all-employee-handbook#25-1-common-terms",
+            "all-employee-handbook#7-1-annual-learning-budget",
+            "all-employee-handbook#21-2-relocation-package"
+          ],
+          "top_score": 4.863
+        },
+        {
+          "id": 17,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#6-6-performance-improvement-plans",
+            "all-employee-handbook#24-8-handling-underperformance",
+            "all-employee-handbook#26-4-people-processes",
+            "all-employee-handbook#20-5-offers-and-references",
+            "all-employee-handbook#24-11-leading-during-incidents-and-change"
+          ],
+          "top_score": 6.202
+        },
+        {
+          "id": 18,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#7-4-tuition-support-for-degrees",
+            "all-employee-handbook#18-4-final-pay-and-settlement",
+            "all-employee-handbook#26-2-pay-benefits-and-learning",
+            "all-employee-handbook#21-3-repayment",
+            "all-employee-handbook#21-9-personal-travel-combined-with-business"
+          ],
+          "top_score": 5.09
+        },
+        {
+          "id": 19,
+          "part": "B",
+          "rank": 2,
+          "hit1": false,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#26-2-pay-benefits-and-learning",
+            "all-employee-handbook#8-3-retirement-savings",
+            "all-employee-handbook#8-2-life-and-accident-insurance",
+            "all-employee-handbook#20-5-offers-and-references",
+            "all-employee-handbook#18-6-benefits-after-leaving"
+          ],
+          "top_score": 1.46
+        },
+        {
+          "id": 20,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#8-5-employee-assistance-programme",
+            "all-employee-handbook#26-2-pay-benefits-and-learning",
+            "all-employee-handbook#27-3-appendix-c-revision-history",
+            "all-employee-handbook#7-5-mentoring-programme",
+            "all-employee-handbook#16-7-inclusive-meetings-and-events"
+          ],
+          "top_score": 6.008
+        },
+        {
+          "id": 21,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#9-2-laptop-refresh",
+            "all-employee-handbook#9-3-looking-after-equipment",
+            "all-employee-handbook#9-1-what-you-receive",
+            "all-it-security-handbook#devices",
+            "all-employee-handbook#11-3-lost-or-stolen-devices"
+          ],
+          "top_score": 4.175
+        },
+        {
+          "id": 22,
+          "part": "B",
+          "rank": 2,
+          "hit1": false,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#22-2-pune-office",
+            "all-employee-handbook#10-3-assembly-points",
+            "all-employee-handbook#1-2-who-we-are",
+            "all-employee-handbook#22-6-parking-and-commuting",
+            "all-employee-handbook#8-6-cafeteria-and-refreshments"
+          ],
+          "top_score": 4.345
+        },
+        {
+          "id": 23,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#11-5-data-classification",
+            "all-employee-handbook#16-3-pay-equity",
+            "all-employee-handbook#6-5-calibration",
+            "all-employee-handbook#14-1-what-the-company-owns",
+            "all-employee-handbook#11-6-personal-data-and-privacy"
+          ],
+          "top_score": 2.834
+        },
+        {
+          "id": 24,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#19-4-on-call-allowance",
+            "all-employee-handbook#19-5-rest-after-a-night-call-out",
+            "all-employee-handbook#19-6-being-ready-for-a-shift",
+            "all-employee-handbook#19-2-how-the-rota-works",
+            "all-employee-handbook#19-9-looking-after-on-call-staff"
+          ],
+          "top_score": 4.353
+        },
+        {
+          "id": 25,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#20-3-the-referral-programme",
+            "all-employee-handbook#18-4-final-pay-and-settlement",
+            "all-employee-handbook#21-2-relocation-package",
+            "all-employee-handbook#19-4-on-call-allowance",
+            "all-employee-handbook#7-4-tuition-support-for-degrees"
+          ],
+          "top_score": 3.364
+        },
+        {
+          "id": 26,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#21-2-relocation-package",
+            "all-employee-handbook#21-3-repayment",
+            "all-employee-handbook#21-4-visas-and-immigration",
+            "all-employee-handbook#18-4-final-pay-and-settlement",
+            "all-employee-handbook#21-1-relocation-overview"
+          ],
+          "top_score": 5.751
+        },
+        {
+          "id": 27,
+          "part": "B",
+          "rank": 2,
+          "hit1": false,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#8-6-cafeteria-and-refreshments",
+            "all-employee-handbook#22-3-singapore-office",
+            "all-employee-handbook#9-1-what-you-receive",
+            "all-employee-handbook#22-8-quiet-and-focus-spaces",
+            "all-employee-handbook#22-2-pune-office"
+          ],
+          "top_score": 3.005
+        },
+        {
+          "id": 28,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#23-5-volunteering",
+            "all-employee-handbook#26-2-pay-benefits-and-learning",
+            "all-employee-handbook#7-2-learning-days",
+            "all-office-holiday-list#company-holidays",
+            "all-employee-handbook#4-3-the-onboarding-buddy"
+          ],
+          "top_score": 4.883
+        },
+        {
+          "id": 29,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#24-2-manager-essentials-training",
+            "all-employee-handbook#4-5-mandatory-training-schedule",
+            "all-employee-handbook#4-4-the-30-60-90-plan",
+            "all-employee-handbook#4-2-your-first-week",
+            "all-employee-handbook#18-2-handover"
+          ],
+          "top_score": 7.475
+        },
+        {
+          "id": 30,
+          "part": "B",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#18-8-redundancy-and-restructuring",
+            "all-employee-handbook#16-1-our-commitment",
+            "all-employee-handbook#15-3-respect-online",
+            "all-employee-handbook#21-3-repayment",
+            "all-employee-handbook#14-1-what-the-company-owns"
+          ],
+          "top_score": 0.348
+        },
+        {
+          "id": 31,
+          "part": "C",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-incident-runbook#post-incident-review",
+            "all-employee-handbook#19-8-after-the-incident",
+            "all-employee-handbook#24-11-leading-during-incidents-and-change",
+            "all-employee-handbook#26-4-people-processes",
+            "all-employee-handbook#10-6-reporting-accidents-and-near-misses"
+          ],
+          "top_score": 8.717
+        },
+        {
+          "id": 32,
+          "part": "C",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#3-6-notice-periods",
+            "all-employee-handbook#27-4-appendix-d-quick-reference-of-key-numbers",
+            "all-employee-handbook#26-4-people-processes",
+            "all-employee-handbook#3-5-probation",
+            "all-employee-handbook#18-1-resigning"
+          ],
+          "top_score": 5.409
+        },
+        {
+          "id": 33,
+          "part": "C",
+          "rank": 3,
+          "hit1": false,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#26-3-security-and-safety",
+            "all-employee-handbook#9-3-looking-after-equipment",
+            "all-employee-handbook#11-3-lost-or-stolen-devices",
+            "all-it-security-handbook#devices",
+            "all-employee-handbook#10-6-reporting-accidents-and-near-misses"
+          ],
+          "top_score": 5.776
+        },
+        {
+          "id": 34,
+          "part": "C",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-employee-handbook#3-5-probation",
+            "all-employee-handbook#26-4-people-processes",
+            "all-employee-handbook#27-4-appendix-d-quick-reference-of-key-numbers",
+            "all-employee-handbook#3-6-notice-periods",
+            "all-employee-handbook#20-6-internal-transfers"
+          ],
+          "top_score": 7.909
+        },
+        {
+          "id": 35,
+          "part": "C",
+          "rank": 1,
+          "hit1": true,
+          "hit5": true,
+          "all_groups@5": true,
+          "top": [
+            "all-incident-runbook#escalation",
+            "all-employee-handbook#13-6-escalating-service-incidents",
+            "all-employee-handbook#19-3-response-commitments",
+            "all-incident-runbook#response-times",
+            "all-incident-runbook#incident-commander"
+          ],
+          "top_score": 6.431
+        }
+      ]
+    }
+  },
+  "leak_check": {
+    "hits_checked": 2820,
+    "leaks": []
+  }
+}

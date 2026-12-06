@@ -1,0 +1,39 @@
+services:
+  qdrant:
+    image: qdrant/qdrant:v1.20.2
+    volumes:
+      - qdrant_data:/qdrant/storage
+    healthcheck:
+      test: ["CMD-SHELL", "bash -c ':> /dev/tcp/127.0.0.1/6333' || exit 1"]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+    # Not published to the host: only the app container talks to Qdrant.
+
+  app:
+    build: .
+    image: secure-knowledge-assistant:latest
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      QDRANT_URL: http://qdrant:6333
+      AUDIT_LOG_FILE: /app/logs/audit.jsonl
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data/docs:/app/data/docs:ro   # the document set (re-indexed on start when it changes)
+      - ./config:/app/config            # hashed API keys; edits (e.g. revocation) apply without restart
+      - ./logs:/app/logs                # audit log
+    depends_on:
+      qdrant:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/healthz')"]
+      interval: 10s
+      timeout: 5s
+      start_period: 120s
+      retries: 10
+
+volumes:
+  qdrant_data:
